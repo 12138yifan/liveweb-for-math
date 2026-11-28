@@ -1,0 +1,2799 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>一次函数 · 数形结合互动实验室</title>
+  <meta name="description" content="面向初中数学的交互式函数学习平台，帮助学生打通平面直角坐标系、点坐标与函数解析式之间的数形结合理解。" />
+  <meta name="theme-color" content="#1d4ed8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="一次函数实验室" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <style>
+    :root {
+      --background: #f8fafc; --card: #ffffff; --foreground: #0f172a; --muted-foreground: #64748b;
+      --border: #cbd5e1; --card-border: #e2e8f0; --primary: #1d4ed8; --primary-foreground: #ffffff;
+      --secondary: #eff6ff; --secondary-foreground: #1e3a8a; --link: #1d4ed8;
+      --success: #15803d; --warning: #b45309; --error: #dc2626;
+      --chart-1: #1d4ed8; --chart-2: #ea580c; --chart-3: #15803d; --chart-4: #d97706;
+    }
+    html.dark {
+      --background: #0f172a; --card: #1e293b; --foreground: #f1f5f9; --muted-foreground: #94a3b8;
+      --border: #334155; --card-border: #334155; --primary: #3b82f6; --primary-foreground: #ffffff;
+      --secondary: #1e3a5f; --secondary-foreground: #dbeafe; --link: #60a5fa;
+      --success: #22c55e; --warning: #f59e0b; --error: #ef4444;
+      --chart-1: #60a5fa; --chart-2: #fb923c; --chart-3: #4ade80; --chart-4: #fbbf24;
+    }
+    button, input { font-family: inherit; }
+    .hidden { display: none !important; } .block { display: block; } .inline-block { display: inline-block; }
+    .inline-flex { display: inline-flex; } .flex { display: flex; } .flex-col { flex-direction: column; }
+    .flex-wrap { flex-wrap: wrap; } .flex-1 { flex: 1 1 0%; } .grid { display: grid; }
+    .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .items-center { align-items: center; } .items-start { align-items: flex-start; }
+    .justify-between { justify-content: space-between; } .justify-center { justify-content: center; }
+    .gap-1 { gap: 0.25rem; } .gap-1\.5 { gap: 0.375rem; } .gap-2 { gap: 0.5rem; }
+    .gap-2\.5 { gap: 0.625rem; } .gap-3 { gap: 0.75rem; } .gap-x-4 { column-gap: 1rem; } .gap-y-1 { row-gap: 0.25rem; }
+    .space-y-1 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.25rem; }
+    .space-y-1\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.375rem; }
+    .space-y-2 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.5rem; }
+    .space-y-2\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.625rem; }
+    .space-y-3 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.75rem; }
+    .max-w-7xl { max-width: 80rem; } .mx-auto { margin-left: auto; margin-right: auto; }
+    .m-0 { margin: 0; } .mt-0\.5 { margin-top: 0.125rem; } .mt-1 { margin-top: 0.25rem; } .mb-0\.5 { margin-bottom: 0.125rem; }
+    .p-0 { padding: 0; } .p-1 { padding: 0.25rem; } .p-2 { padding: 0.5rem; } .p-2\.5 { padding: 0.625rem; } .p-3\.5 { padding: 0.875rem; }
+    .px-1 { padding-left: 0.25rem; padding-right: 0.25rem; } .px-1\.5 { padding-left: 0.375rem; padding-right: 0.375rem; }
+    .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; } .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
+    .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; } .px-3\.5 { padding-left: 0.875rem; padding-right: 0.875rem; }
+    .px-4 { padding-left: 1rem; padding-right: 1rem; }
+    .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; } .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+    .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; } .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+    .py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; } .py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+    .pt-1 { padding-top: 0.25rem; } .pb-0\.5 { padding-bottom: 0.125rem; } .pl-2 { padding-left: 0.5rem; }
+    .w-full { width: 100%; } .h-full { height: 100%; } .min-h-screen { min-height: 100vh; } .min-w-0 { min-width: 0; }
+    .w-2\.5 { width: 0.625rem; } .h-2\.5 { height: 0.625rem; } .w-7 { width: 1.75rem; } .h-7 { height: 1.75rem; }
+    .w-12 { width: 3rem; } .w-20 { width: 5rem; }
+    .relative { position: relative; } .absolute { position: absolute; }
+    .top-2\.5 { top: 0.625rem; } .left-2\.5 { left: 0.625rem; } .bottom-2\.5 { bottom: 0.625rem; } .right-2\.5 { right: 0.625rem; }
+    .pointer-events-none { pointer-events: none; } .cursor-pointer { cursor: pointer; }
+    .overflow-hidden { overflow: hidden; } .overflow-x-auto { overflow-x: auto; } .whitespace-nowrap { white-space: nowrap; }
+    .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .text-left { text-align: left; } .text-center { text-align: center; }
+    .text-xs { font-size: 12px; line-height: 1.45; } .text-sm { font-size: 14px; line-height: 1.45; } .text-base { font-size: 16px; line-height: 1.5; }
+    .font-medium { font-weight: 500; } .font-semibold { font-weight: 600; } .font-bold { font-weight: 700; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; } .font-sans { font-family: inherit; }
+    .tabular-nums { font-variant-numeric: tabular-nums; } .tracking-tight { letter-spacing: -0.015em; }
+    .tracking-wide { letter-spacing: 0.04em; } .uppercase { text-transform: uppercase; } .leading-relaxed { line-height: 1.625; }
+    .opacity-80 { opacity: 0.8; } .opacity-95 { opacity: 0.95; } .outline-none { outline: none; } .border-collapse { border-collapse: collapse; }
+    .rounded { border-radius: 0.25rem; } .rounded-md { border-radius: 0.375rem; } .rounded-lg { border-radius: 0.5rem; }
+    .rounded-xl { border-radius: 0.75rem; } .rounded-full { border-radius: 9999px; }
+    .border { border: 1px solid var(--border); } .border-0 { border: 0; }
+    .border-t { border-top: 1px solid var(--card-border); } .border-b { border-bottom: 1px solid var(--card-border); }
+    .border-x { border-left: 1px solid var(--card-border); border-right: 1px solid var(--card-border); }
+    .border-l-2 { border-left: 2px solid var(--primary); } .last\:border-0:last-child { border-bottom: 0; }
+    .bg-transparent { background: transparent; }
+    .bg-\[var\(--background\)\] { background: var(--background); } .bg-\[var\(--card\)\] { background: var(--card); }
+    .bg-\[var\(--primary\)\] { background: var(--primary); } .bg-\[var\(--secondary\)\] { background: var(--secondary); }
+    .text-\[var\(--foreground\)\] { color: var(--foreground); } .text-\[var\(--muted-foreground\)\] { color: var(--muted-foreground); }
+    .text-\[var\(--primary-foreground\)\] { color: var(--primary-foreground); } .text-\[var\(--secondary-foreground\)\] { color: var(--secondary-foreground); }
+    .text-\[var\(--link\)\] { color: var(--link); }
+    .border-\[var\(--border\)\] { border-color: var(--border); } .border-\[var\(--card-border\)\] { border-color: var(--card-border); }
+    .border-\[var\(--primary\)\] { border-color: var(--primary); }
+    .hover\:bg-\[var\(--secondary\)\]:hover { background: var(--secondary); } .hover\:underline:hover { text-decoration: underline; }
+    @media (min-width: 640px) {
+      .sm\:px-5 { padding-left: 1.25rem; padding-right: 1.25rem; } .sm\:py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+      .sm\:text-sm { font-size: 14px; } .sm\:text-lg { font-size: 18px; }
+      .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (min-width: 1024px) {
+      .lg\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+      .lg\:col-span-7 { grid-column: span 7 / span 7; } .lg\:col-span-5 { grid-column: span 5 / span 5; }
+    }
+    @media (min-width: 1280px) {
+      .xl\:col-span-8 { grid-column: span 8 / span 8; } .xl\:col-span-4 { grid-column: span 4 / span 4; }
+    }
+
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--foreground);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .math-var {
+      font-family: "Times New Roman", Georgia, "STIX Two Math", serif;
+      font-style: italic;
+      font-weight: 600;
+    }
+    .math-expr {
+      font-family: "Times New Roman", Georgia, serif;
+      letter-spacing: 0.01em;
+    }
+    .frac {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: middle;
+      margin: 0 2px;
+      font-size: 0.86em;
+      line-height: 1.05;
+    }
+    .frac .num {
+      border-bottom: 1.5px solid currentColor;
+      padding: 0 3px 1px;
+    }
+    .frac .den {
+      padding: 1px 3px 0;
+    }
+    input[type="range"] {
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+    .tab-btn {
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .tab-btn[data-active="true"] {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .pill-btn {
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+    .pill-btn:active {
+      transform: scale(0.98);
+    }
+    .pill-btn[data-active="true"] {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .canvas-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      min-height: 320px;
+      max-height: 580px;
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    @media (min-width: 1024px) {
+      .canvas-wrap {
+        aspect-ratio: auto;
+        height: 540px;
+      }
+    }
+    .quad-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px;
+      width: 68px;
+      height: 52px;
+    }
+    .quad-cell {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 600;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      color: var(--muted-foreground);
+      background: var(--background);
+    }
+    .quad-cell.active {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .blurred-formula {
+      filter: blur(7px);
+      user-select: none;
+      pointer-events: none;
+      transition: filter 0.2s ease;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] min-h-screen">
+<div id="app-root" class="max-w-7xl mx-auto px-3 sm:px-5 py-3 sm:py-4 space-y-3">
+    <!-- Top Header -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="min-w-0">
+        <div class="flex items-center gap-2.5 flex-wrap">
+          <h1 class="text-base sm:text-lg font-bold tracking-tight text-[var(--foreground)] m-0">
+            一次函数 · 数形结合互动实验室
+          </h1>
+          <span class="text-xs px-2 py-0.5 rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">
+            初中数学 · 坐标系 / 点 / 解析式
+          </span>
+        </div>
+        <p class="text-xs text-[var(--muted-foreground)] mt-1 m-0">
+          拖动坐标系里的点、拨动参数滑块，实时看见“数”与“形”怎样一一对应
+        </p>
+      </div>
+      <div class="flex items-center gap-2 flex-wrap">
+        <button id="btn-install-pwa" type="button" class="hidden pill-btn text-xs px-3 py-1.5 rounded-lg border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-medium cursor-pointer">安装到桌面</button>
+        <button id="btn-blind-mode" type="button" class="pill-btn text-xs px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:bg-[var(--secondary)] font-medium cursor-pointer" title="课堂演示时可先遮挡解析式，让学生看图口答后再揭晓">
+          课堂盲测：关
+        </button>
+        <button id="btn-theme-toggle" type="button" class="pill-btn text-xs px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:bg-[var(--secondary)] font-medium cursor-pointer">护眼黑板</button><button id="btn-toggle-quads" type="button" class="pill-btn text-xs px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:bg-[var(--secondary)] font-medium cursor-pointer" data-active="true">
+          象限标注
+        </button>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5" role="tablist" aria-label="学习模块">
+      <button type="button" role="tab" data-tab="concept" data-active="true" class="tab-btn whitespace-nowrap text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] cursor-pointer">
+        1. 点与解析式
+      </button>
+      <button type="button" role="tab" data-tab="prop" data-active="false" class="tab-btn whitespace-nowrap text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] cursor-pointer">
+        2. 正比例函数 <span class="math-expr">y = kx</span>
+      </button>
+      <button type="button" role="tab" data-tab="linear" data-active="false" class="tab-btn whitespace-nowrap text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] cursor-pointer">
+        3. 一次函数 <span class="math-expr">y = kx + b</span>
+      </button>
+      <button type="button" role="tab" data-tab="twopoints" data-active="false" class="tab-btn whitespace-nowrap text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] cursor-pointer">
+        4. 两点定一线（待定系数法）
+      </button>
+      <button type="button" role="tab" data-tab="quiz" data-active="false" class="tab-btn whitespace-nowrap text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] cursor-pointer">
+        5. 互动闯关
+      </button>
+    </nav>
+
+    <!-- Main Workspace: Left Canvas + Right Controls -->
+    <main class="grid grid-cols-1 lg:grid-cols-12 gap-3 items-start">
+      <!-- Left: Interactive Coordinate Plane -->
+      <section class="lg:col-span-7 xl:col-span-8 bg-[var(--card)] border border-[var(--border)] rounded-xl overflow-hidden flex flex-col">
+        <!-- Formula Banner above canvas -->
+        <div class="px-4 py-2.5 border-b border-[var(--card-border)] flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <span id="stage-badge" class="text-xs font-medium px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+              当前函数
+            </span>
+            <div id="formula-banner" class="text-base sm:text-lg font-bold text-[var(--foreground)] math-expr truncate">
+              y = 2x - 1
+            </div>
+            <button id="btn-peek-formula" type="button" class="hidden text-xs px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+              揭晓解析式
+            </button>
+          </div>
+          <div id="canvas-hint" class="text-xs text-[var(--muted-foreground)]">
+            可拖拽图中的彩色圆点，体验“点动则数变”
+          </div>
+        </div>
+
+        <!-- Canvas Container -->
+        <div class="canvas-wrap bg-[var(--background)]" id="canvas-container">
+          <canvas id="plane-canvas" class="block w-full h-full"></canvas>
+
+          <!-- Live Pointer Readout Pill -->
+          <div id="coord-readout" class="pointer-events-none absolute top-2.5 left-2.5 px-2.5 py-1 rounded-md bg-[var(--card)] border border-[var(--border)] text-xs font-mono tabular-nums text-[var(--foreground)] opacity-95">
+            鼠标位置：—
+          </div>
+
+          <!-- Canvas Zoom / Reset Controls -->
+          <div class="absolute bottom-2.5 right-2.5 flex items-center gap-1.5 bg-[var(--card)] border border-[var(--border)] rounded-lg p-1">
+            <button id="btn-zoom-in" type="button" class="w-7 h-7 flex items-center justify-center rounded text-sm font-bold text-[var(--foreground)] hover:bg-[var(--secondary)] cursor-pointer" title="放大坐标系">+</button>
+            <button id="btn-zoom-out" type="button" class="w-7 h-7 flex items-center justify-center rounded text-sm font-bold text-[var(--foreground)] hover:bg-[var(--secondary)] cursor-pointer" title="缩小坐标系">−</button>
+            <button id="btn-reset-view" type="button" class="px-2 h-7 flex items-center justify-center rounded text-xs font-medium text-[var(--foreground)] hover:bg-[var(--secondary)] cursor-pointer" title="恢复居中视图">居中</button>
+          </div>
+        </div>
+
+        <!-- Bottom Legend / Key Idea Strip -->
+        <div id="canvas-footer" class="px-4 py-2.5 border-t border-[var(--card-border)] flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+          <div id="footer-legend" class="flex flex-wrap items-center gap-x-4 gap-y-1"></div>
+          <div id="footer-tip" class="font-medium text-[var(--foreground)]"></div>
+        </div>
+      </section>
+
+      <!-- Right: Pedagogical Control & Analysis Panel -->
+      <aside class="lg:col-span-5 xl:col-span-4 space-y-3 min-w-0">
+        <!-- TAB 1: Concept (点与解析式) -->
+        <div id="panel-concept" class="space-y-3">
+          <!-- Scenario / Function Picker -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="text-sm font-bold text-[var(--foreground)] m-0">选择函数规则（含济南生活情境）</h2>
+              <span class="text-xs text-[var(--muted-foreground)]">对应法则</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5" id="concept-presets">
+              <button type="button" data-preset="0" class="pill-btn text-left text-xs px-2.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer" data-active="true">
+                <div class="font-semibold">基础一次函数</div>
+                <div class="opacity-80 math-expr">y = 2x - 1</div>
+              </button>
+              <button type="button" data-preset="1" class="pill-btn text-left text-xs px-2.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+                <div class="font-semibold">泉城绿道骑行</div>
+                <div class="opacity-80 math-expr">y = 1.5x (路程与时间)</div>
+              </button>
+              <button type="button" data-preset="2" class="pill-btn text-left text-xs px-2.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+                <div class="font-semibold">水箱匀速放水</div>
+                <div class="opacity-80 math-expr">y = -x + 4 (余水量)</div>
+              </button>
+              <button type="button" data-preset="3" class="pill-btn text-left text-xs px-2.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+                <div class="font-semibold">起步价计费模型</div>
+                <div class="opacity-80 math-expr">y = 0.5x + 2</div>
+              </button>
+            </div>
+            <p id="concept-story" class="text-xs text-[var(--muted-foreground)] bg-[var(--background)] border border-[var(--card-border)] rounded-lg px-2.5 py-2 m-0 leading-relaxed"></p>
+          </div>
+
+          <!-- Function Machine: Input x -> Output y -> Plot Point -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="text-sm font-bold text-[var(--foreground)] m-0">函数机器：输入 x → 算出 y → 描成点</h2>
+            </div>
+
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-xs text-[var(--muted-foreground)]">快速取 <span class="math-var">x</span>：</span>
+              <div id="quick-x-btns" class="flex flex-wrap gap-1"></div>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <label for="concept-x-input" class="text-xs text-[var(--muted-foreground)] whitespace-nowrap">自变量 <span class="math-var">x</span> =</label>
+              <input id="concept-x-input" type="number" step="0.5" min="-6" max="6" value="2" class="w-20 px-2 py-1 text-xs font-mono rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]">
+              <button id="btn-plot-point" type="button" class="flex-1 text-xs font-semibold px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer">
+                计算并描点
+              </button>
+            </div>
+
+            <!-- Live Calculation Pipeline -->
+            <div id="machine-pipeline" class="grid grid-cols-3 gap-1.5 text-center text-xs bg-[var(--background)] border border-[var(--card-border)] rounded-lg p-2">
+              <div>
+                <div class="text-[var(--muted-foreground)]">输入自变量</div>
+                <div id="pipe-in" class="font-bold font-mono mt-0.5 text-sm">x = 2</div>
+              </div>
+              <div class="border-x border-[var(--card-border)] px-1">
+                <div class="text-[var(--muted-foreground)]">代入解析式</div>
+                <div id="pipe-rule" class="font-bold font-mono mt-0.5 text-sm">2×2 - 1</div>
+              </div>
+              <div>
+                <div class="text-[var(--muted-foreground)]">输出点坐标</div>
+                <div id="pipe-out" class="font-bold font-mono mt-0.5 text-sm">(2, 3)</div>
+              </div>
+            </div>
+
+            <!-- Action Row: Trace animation, show line, clear points -->
+            <div class="flex flex-wrap gap-1.5">
+              <button id="btn-scan-line" type="button" class="pill-btn flex-1 text-xs font-medium px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+                ▶ 连续扫描成线
+              </button>
+              <button id="btn-toggle-concept-line" type="button" data-active="true" class="pill-btn text-xs font-medium px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+                显示直线
+              </button>
+              <button id="btn-clear-plotted" type="button" class="pill-btn text-xs font-medium px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+                清空描点
+              </button>
+            </div>
+
+            <!-- Plotted Points Table -->
+            <div class="overflow-x-auto">
+              <table class="w-full text-xs text-center border-collapse">
+                <thead>
+                  <tr class="border-b border-[var(--card-border)] text-[var(--muted-foreground)]">
+                    <th class="py-1 px-2 font-medium">点</th>
+                    <th class="py-1 px-2 font-medium"><span class="math-var">x</span>（横坐标）</th>
+                    <th class="py-1 px-2 font-medium"><span class="math-var">y</span>（纵坐标）</th>
+                    <th class="py-1 px-2 font-medium">对应坐标</th>
+                  </tr>
+                </thead>
+                <tbody id="concept-table-body" class="font-mono tabular-nums"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Free Point P Membership Tester -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="text-sm font-bold text-[var(--foreground)] m-0">拖动检验点 <span class="math-var">P</span>：点在图像上吗？</h2>
+              <button id="btn-snap-p" type="button" class="text-xs px-2 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:bg-[var(--secondary)] cursor-pointer">
+                放到直线上
+              </button>
+            </div>
+            <div id="point-p-verify" class="text-xs space-y-1.5 bg-[var(--background)] border border-[var(--card-border)] rounded-lg p-2.5 leading-relaxed"></div>
+          </div>
+        </div>
+
+        <!-- TAB 2: Proportional Function y = kx -->
+        <div id="panel-prop" class="hidden space-y-3">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-3">
+            <div class="flex items-center justify-between">
+              <h2 class="text-sm font-bold text-[var(--foreground)] m-0">调节比例系数 <span class="math-var">k</span>（<span class="math-var">k</span> ≠ 0）</h2>
+              <span id="prop-k-badge" class="text-sm font-bold font-mono px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">k = 2</span>
+            </div>
+            <div class="space-y-1.5">
+              <input id="prop-k-slider" type="range" min="-4" max="4" step="0.5" value="2" class="w-full">
+              <div class="flex justify-between text-xs text-[var(--muted-foreground)] font-mono">
+                <span>-4</span><span>-2</span><span>0 (不可取)</span><span>2</span><span>4</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-1.5" id="prop-k-presets">
+              <button type="button" data-k="3" class="pill-btn text-xs font-mono px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">k = 3</button>
+              <button type="button" data-k="2" class="pill-btn text-xs font-mono px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">k = 2</button>
+              <button type="button" data-k="1" class="pill-btn text-xs font-mono px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">k = 1</button>
+              <button type="button" data-k="0.5" class="pill-btn text-xs font-mono px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">k = 1/2</button>
+              <button type="button" data-k="-0.5" class="pill-btn text-xs font-mono px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">k = -1/2</button>
+              <button type="button" data-k="-1" class="pill-btn text-xs font-mono px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">k = -1</button>
+              <button type="button" data-k="-2" class="pill-btn text-xs font-mono px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">k = -2</button>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1 border-t border-[var(--card-border)]">
+              <button id="btn-prop-step" type="button" data-active="true" class="pill-btn text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+                台阶三角形 (Δx=1)
+              </button>
+              <button id="btn-prop-ref" type="button" data-active="false" class="pill-btn text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+                对比 y = x
+              </button>
+              <button id="btn-prop-pin" type="button" class="pill-btn text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+                固定当前对比线
+              </button>
+            </div>
+          </div>
+
+          <!-- Dynamic Properties Summary -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="text-sm font-bold text-[var(--foreground)] m-0">正比例函数性质实时归纳</h2>
+              <div id="prop-quad-badge" class="quad-grid" aria-label="经过象限图示"></div>
+            </div>
+            <div id="prop-summary" class="text-xs space-y-2 leading-relaxed"></div>
+          </div>
+
+          <!-- Key Points Table -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-2">
+            <h3 class="text-xs font-bold text-[var(--muted-foreground)] uppercase tracking-wide m-0">
+              “两点法”画正比例函数（必过原点与 (1, k)）
+            </h3>
+            <div id="prop-table" class="text-xs font-mono"></div>
+          </div>
+        </div>
+
+        <!-- TAB 3: Linear Function y = kx + b -->
+        <div id="panel-linear" class="hidden space-y-3">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-3">
+            <h2 class="text-sm font-bold text-[var(--foreground)] m-0">
+              同时探索 <span class="math-var">k</span>（倾斜方向）与 <span class="math-var">b</span>（上下平移）
+            </h2>
+
+            <!-- k slider -->
+            <div class="space-y-1">
+              <div class="flex items-center justify-between text-xs">
+                <label for="linear-k-slider" class="font-medium text-[var(--foreground)]">斜率 <span class="math-var">k</span>（决定升降与陡缓）</label>
+                <span id="linear-k-val" class="font-mono font-bold px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">k = 1</span>
+              </div>
+              <input id="linear-k-slider" type="range" min="-4" max="4" step="0.5" value="1" class="w-full">
+            </div>
+
+            <!-- b slider -->
+            <div class="space-y-1">
+              <div class="flex items-center justify-between text-xs">
+                <label for="linear-b-slider" class="font-medium text-[var(--foreground)]">截距 <span class="math-var">b</span>（决定与 y 轴交点）</label>
+                <span id="linear-b-val" class="font-mono font-bold px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">b = 2</span>
+              </div>
+              <input id="linear-b-slider" type="range" min="-5" max="5" step="0.5" value="2" class="w-full">
+            </div>
+
+            <!-- Visual Helpers -->
+            <div class="flex flex-wrap gap-1.5 pt-1 border-t border-[var(--card-border)]">
+              <button id="btn-linear-ghost" type="button" data-active="true" class="pill-btn text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+                平移来源 y = kx
+              </button>
+              <button id="btn-linear-intercepts" type="button" data-active="true" class="pill-btn text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+                标注坐标轴交点
+              </button>
+              <button id="btn-linear-area" type="button" data-active="false" class="pill-btn text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+                围成三角形面积
+              </button>
+            </div>
+          </div>
+
+          <!-- Linear Properties & Intercepts Card -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="text-sm font-bold text-[var(--foreground)] m-0">数形结合诊断卡</h2>
+              <div id="linear-quad-badge" class="quad-grid" aria-label="一次函数经过象限"></div>
+            </div>
+            <div id="linear-summary" class="text-xs space-y-2 leading-relaxed"></div>
+          </div>
+        </div>
+
+        <!-- TAB 4: Two Points -> Equation (待定系数法) -->
+        <div id="panel-twopoints" class="hidden space-y-3">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="text-sm font-bold text-[var(--foreground)] m-0">拖动 A、B 两点，反推函数解析式</h2>
+              <button id="btn-random-ab" type="button" class="text-xs px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:bg-[var(--secondary)] cursor-pointer">
+                随机两点
+              </button>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <div class="bg-[var(--background)] border border-[var(--card-border)] rounded-lg p-2 space-y-1.5">
+                <div class="font-bold text-[var(--foreground)]">点 A 坐标</div>
+                <div class="flex items-center gap-1.5">
+                  <label class="text-[var(--muted-foreground)]">x₁</label>
+                  <input id="ab-x1" type="number" step="1" min="-7" max="7" value="-1" class="w-full px-1.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] font-mono">
+                  <label class="text-[var(--muted-foreground)]">y₁</label>
+                  <input id="ab-y1" type="number" step="1" min="-6" max="6" value="-1" class="w-full px-1.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] font-mono">
+                </div>
+              </div>
+              <div class="bg-[var(--background)] border border-[var(--card-border)] rounded-lg p-2 space-y-1.5">
+                <div class="font-bold text-[var(--foreground)]">点 B 坐标</div>
+                <div class="flex items-center gap-1.5">
+                  <label class="text-[var(--muted-foreground)]">x₂</label>
+                  <input id="ab-x2" type="number" step="1" min="-7" max="7" value="2" class="w-full px-1.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] font-mono">
+                  <label class="text-[var(--muted-foreground)]">y₂</label>
+                  <input id="ab-y2" type="number" step="1" min="-6" max="6" value="5" class="w-full px-1.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] font-mono">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live Step-by-Step 待定系数法 -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-2.5">
+            <h2 class="text-sm font-bold text-[var(--foreground)] m-0">待定系数法 · 标准解题步骤</h2>
+            <div id="twopoints-steps" class="text-xs space-y-2 leading-relaxed"></div>
+          </div>
+        </div>
+
+        <!-- TAB 5: Interactive Quiz (互动闯关) -->
+        <div id="panel-quiz" class="hidden space-y-3">
+          <!-- Score & Mode Selector -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="text-sm font-bold text-[var(--foreground)] m-0">选择闯关题型</h2>
+              <div class="text-xs font-mono tabular-nums text-[var(--muted-foreground)]">
+                答对 <span id="quiz-correct" class="font-bold text-[var(--foreground)]">0</span> / <span id="quiz-total">0</span>
+                · 连胜 <span id="quiz-streak" class="font-bold text-[var(--foreground)]">0</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-1.5" id="quiz-mode-btns">
+              <button type="button" data-qmode="plot" data-active="true" class="pill-btn text-xs px-2.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer text-left">
+                <div class="font-semibold">① 描点作图关</div>
+                <div class="opacity-80">看解析式点两点</div>
+              </button>
+              <button type="button" data-qmode="read" class="pill-btn text-xs px-2.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer text-left">
+                <div class="font-semibold">② 看图写式关</div>
+                <div class="opacity-80">由直线写出 k、b</div>
+              </button>
+              <button type="button" data-qmode="point" class="pill-btn text-xs px-2.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer text-left">
+                <div class="font-semibold">③ 点线关系关</div>
+                <div class="opacity-80">代入验证与求坐标</div>
+              </button>
+              <button type="button" data-qmode="sign" class="pill-btn text-xs px-2.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer text-left">
+                <div class="font-semibold">④ k,b 符号关</div>
+                <div class="opacity-80">看象限判正负</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Active Question Card -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span id="quiz-tag" class="text-xs font-semibold px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">描点作图</span>
+              <button id="btn-quiz-hint" type="button" class="text-xs text-[var(--link)] hover:underline cursor-pointer bg-transparent border-0 p-0">
+                需要提示？
+              </button>
+            </div>
+
+            <div id="quiz-prompt" class="text-sm font-medium text-[var(--foreground)] leading-relaxed"></div>
+
+            <div id="quiz-hint-box" class="hidden text-xs bg-[var(--background)] border border-[var(--card-border)] rounded-lg p-2.5 text-[var(--muted-foreground)] leading-relaxed"></div>
+
+            <!-- Dynamic Answer Input Area -->
+            <div id="quiz-inputs" class="space-y-2.5"></div>
+
+            <div class="flex items-center gap-2 pt-1">
+              <button id="btn-quiz-submit" type="button" class="flex-1 text-xs font-semibold px-3 py-2 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer">
+                提交检验
+              </button>
+              <button id="btn-quiz-next" type="button" class="text-xs font-medium px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:bg-[var(--secondary)] cursor-pointer">
+                换一题 →
+              </button>
+            </div>
+
+            <div id="quiz-feedback" class="hidden text-xs rounded-lg p-2.5 border leading-relaxed"></div>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+  <script>
+    (function () {
+      'use strict';
+
+      // ============================================================
+      // Exact Rational / Fraction Math Utilities
+      // ============================================================
+      function gcd(a, b) {
+        a = Math.abs(Math.round(a));
+        b = Math.abs(Math.round(b));
+        while (b) { const t = a % b; a = b; b = t; }
+        return a || 1;
+      }
+
+      function makeFrac(n, d = 1) {
+        if (d === 0) return { n: 0, d: 1 };
+        if (d < 0) { n = -n; d = -d; }
+        if (n === 0) return { n: 0, d: 1 };
+        const g = gcd(n, d);
+        return { n: n / g, d: d / g };
+      }
+
+      function numToFrac(val) {
+        if (Math.abs(val) < 1e-9) return makeFrac(0, 1);
+        // Handle halves/quarters/tenths cleanly
+        const denom = 100;
+        return makeFrac(Math.round(val * denom), denom);
+      }
+
+      function fracVal(f) { return f.n / f.d; }
+
+      function fracText(f) {
+        if (f.d === 1) return String(f.n);
+        return `${f.n}/${f.d}`;
+      }
+
+      function fracHTML(f, absOnly = false) {
+        const n = absOnly ? Math.abs(f.n) : f.n;
+        if (f.d === 1) return String(n);
+        const sign = (!absOnly && f.n < 0) ? '−' : '';
+        return `${sign}<span class="frac"><span class="num">${Math.abs(f.n)}</span><span class="den">${f.d}</span></span>`;
+      }
+
+      function formatNum(v) {
+        if (Math.abs(v) < 1e-9) return '0';
+        const r = Math.round(v * 100) / 100;
+        return Number.isInteger(r) ? String(r) : String(r);
+      }
+
+      function parseUserNumber(str) {
+        if (!str) return null;
+        const s = str.trim().replace(/，/g, '').replace(/−/g, '-').replace(/\s+/g, '');
+        if (!s) return null;
+        if (/^-?\d+(\.\d+)?$/.test(s)) return parseFloat(s);
+        const m = s.match(/^(-?\d+)\/(-?\d+)$/);
+        if (m) {
+          const den = parseInt(m[2], 10);
+          if (den === 0) return null;
+          return parseInt(m[1], 10) / den;
+        }
+        return null;
+      }
+
+      function formatLinearHTML(kF, bF) {
+        if (kF.n === 0) {
+          return `<span class="math-var">y</span> = ${fracHTML(bF)}`;
+        }
+        let kPart = '';
+        if (kF.n === 1 && kF.d === 1) kPart = '<span class="math-var">x</span>';
+        else if (kF.n === -1 && kF.d === 1) kPart = '−<span class="math-var">x</span>';
+        else kPart = `${fracHTML(kF)}<span class="math-var">x</span>`;
+
+        if (bF.n === 0) {
+          return `<span class="math-var">y</span> = ${kPart}`;
+        }
+        const op = bF.n > 0 ? ' + ' : ' − ';
+        return `<span class="math-var">y</span> = ${kPart}${op}${fracHTML(bF, true)}`;
+      }
+
+      function formatLinearText(kF, bF) {
+        if (kF.n === 0) return `y = ${fracText(bF)}`;
+        let kPart = '';
+        if (kF.n === 1 && kF.d === 1) kPart = 'x';
+        else if (kF.n === -1 && kF.d === 1) kPart = '-x';
+        else kPart = kF.d === 1 ? `${kF.n}x` : `(${kF.n}/${kF.d})x`;
+
+        if (bF.n === 0) return `y = ${kPart}`;
+        const op = bF.n > 0 ? ' + ' : ' - ';
+        const absB = makeFrac(Math.abs(bF.n), bF.d);
+        return `y = ${kPart}${op}${fracText(absB)}`;
+      }
+
+      // ============================================================
+      // Application State
+      // ============================================================
+      const CONCEPT_PRESETS = [
+        {
+          name: '基础一次函数',
+          k: 2, b: -1,
+          story: '规则：“把自变量 x 乘以 2，再减去 1，就得到因变量 y”。每确定一个 x，都有唯一确定的 y 与之对应，组成平面上的一个点 (x, y)。',
+          xUnit: '', yUnit: ''
+        },
+        {
+          name: '泉城绿道骑行',
+          k: 1.5, b: 0,
+          story: '情境：周末在济南百花洲/护城河绿道匀速骑行，速度每分钟 1.5 百米。骑行 x 分钟后，路程 y = 1.5x（正比例函数，时间翻倍，路程翻倍）。',
+          xUnit: '分', yUnit: '百米'
+        },
+        {
+          name: '水箱匀速放水',
+          k: -1, b: 4,
+          story: '情境：一个水箱原有 4 吨水，每小时匀速放出 1 吨水。经过 x 小时后，剩余水量 y = -x + 4。观察：随着 x 增大，y 反而减小！',
+          xUnit: '时', yUnit: '吨'
+        },
+        {
+          name: '起步价计费模型',
+          k: 0.5, b: 2,
+          story: '情境：某服务固定起步费 2 元，之后每增加 1 单位加收 0.5 元，总费用 y = 0.5x + 2。哪怕 x = 0，图像起点也从 (0, 2) 开始。',
+          xUnit: '单位', yUnit: '元'
+        }
+      ];
+
+      const state = {
+        tab: 'concept', // concept | prop | linear | twopoints | quiz
+        blindMode: false,
+        blindPeeked: false,
+        showQuadrants: true,
+
+        // Viewport in math units
+        view: { cx: 0, cy: 0, scale: 36 }, // px per unit
+
+        // Pointer state
+        hoverMath: null,
+        dragging: null, // { type, ... }
+
+        // Tab 1: Concept
+        concept: {
+          presetIdx: 0,
+          k: 2,
+          b: -1,
+          plotted: [
+            { x: -1, y: -3 },
+            { x: 0, y: -1 },
+            { x: 1, y: 1 }
+          ],
+          showLine: true,
+          pointP: { x: 2, y: 1 }, // Free test point P
+          scanning: false,
+          scanX: -4,
+          scanTrail: []
+        },
+
+        // Tab 2: Proportional
+        prop: {
+          k: 2,
+          showStep: true,
+          showRefYeqX: false,
+          pinnedK: null
+        },
+
+        // Tab 3: Linear
+        linear: {
+          k: 1,
+          b: 2,
+          showGhost: true,
+          showIntercepts: true,
+          showArea: false
+        },
+
+        // Tab 4: Two Points
+        twopoints: {
+          A: { x: -1, y: -1 },
+          B: { x: 2, y: 5 }
+        },
+
+        // Tab 5: Quiz
+        quiz: {
+          mode: 'plot', // plot | read | point | sign
+          correct: 0,
+          total: 0,
+          streak: 0,
+          question: null,
+          submitted: false,
+          isCorrect: false,
+          userPoints: [], // for 'plot' mode
+          userLine: null, // { k, b } for 'read' mode feedback
+          selectedSignK: null,
+          selectedSignB: null,
+          selectedPointChoice: null
+        }
+      };
+
+      // ============================================================
+      // DOM Elements
+      // ============================================================
+      const canvas = document.getElementById('plane-canvas');
+      const ctx = canvas.getContext('2d');
+      const canvasContainer = document.getElementById('canvas-container');
+      const coordReadout = document.getElementById('coord-readout');
+      const formulaBanner = document.getElementById('formula-banner');
+      const stageBadge = document.getElementById('stage-badge');
+      const canvasHint = document.getElementById('canvas-hint');
+      const footerLegend = document.getElementById('footer-legend');
+      const footerTip = document.getElementById('footer-tip');
+      const btnBlind = document.getElementById('btn-blind-mode');
+      const btnPeek = document.getElementById('btn-peek-formula');
+      const btnQuads = document.getElementById('btn-toggle-quads');
+
+      // ============================================================
+      // Theme Color Resolver for Canvas
+      // ============================================================
+      function getThemeColors() {
+        const styles = getComputedStyle(document.documentElement);
+        const getVar = (name, fallback) => {
+          const v = styles.getPropertyValue(name).trim();
+          return v || fallback;
+        };
+        const isLight = document.documentElement.classList.contains('light') ||
+          !document.documentElement.classList.contains('dark');
+        // Detect lightness heuristically if neither class is set
+        const bg = getVar('--background', isLight ? '#ffffff' : '#111827');
+        const fg = getVar('--foreground', isLight ? '#111827' : '#f3f4f6');
+        const muted = getVar('--muted-foreground', isLight ? '#6b7280' : '#9ca3af');
+        const border = getVar('--border', isLight ? '#e5e7eb' : '#374151');
+        const primary = getVar('--primary', '#2563eb');
+        const chart1 = getVar('--chart-1', primary);
+        const chart2 = getVar('--chart-2', '#ea580c');
+        const chart3 = getVar('--chart-3', '#16a34a');
+        const chart4 = getVar('--chart-4', '#d97706');
+        const success = getVar('--success', '#16a34a');
+        const warning = getVar('--warning', '#d97706');
+        const error = getVar('--error', '#dc2626');
+        const card = getVar('--card', bg);
+
+        return {
+          bg, card, fg, muted, border,
+          primary, chart1, chart2, chart3, chart4,
+          success, warning, error
+        };
+      }
+
+      // ============================================================
+      // Coordinate Transforms
+      // ============================================================
+      let canvasW = 600, canvasH = 450;
+
+      function resizeCanvas() {
+        const rect = canvasContainer.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvasW = Math.max(280, Math.floor(rect.width));
+        canvasH = Math.max(280, Math.floor(rect.height));
+        canvas.width = Math.floor(canvasW * dpr);
+        canvas.height = Math.floor(canvasH * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        // Responsive default scale on small viewports
+        if (!state._userZoomed) {
+          state.view.scale = Math.max(24, Math.min(42, Math.floor(Math.min(canvasW, canvasH) / 13)));
+        }
+        draw();
+      }
+
+      function toScreen(mx, my) {
+        return {
+          x: canvasW / 2 + (mx - state.view.cx) * state.view.scale,
+          y: canvasH / 2 - (my - state.view.cy) * state.view.scale
+        };
+      }
+
+      function toMath(sx, sy) {
+        return {
+          x: state.view.cx + (sx - canvasW / 2) / state.view.scale,
+          y: state.view.cy - (sy - canvasH / 2) / state.view.scale
+        };
+      }
+
+      function snapVal(v, step = 0.5) {
+        return Math.round(v / step) * step;
+      }
+
+      function distPx(p1, p2) {
+        return Math.hypot(p1.x - p2.x, p1.y - p2.y);
+      }
+
+      // ============================================================
+      // Drawing Helpers
+      // ============================================================
+      function drawLineThrough(k, b, color, width = 2.6, dashed = []) {
+        const leftX = state.view.cx - (canvasW / 2) / state.view.scale - 2;
+        const rightX = state.view.cx + (canvasW / 2) / state.view.scale + 2;
+        const p1 = toScreen(leftX, k * leftX + b);
+        const p2 = toScreen(rightX, k * rightX + b);
+        ctx.save();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = width;
+        ctx.setLineDash(dashed);
+        ctx.beginPath();
+        ctx.moveTo(p1.x, p1.y);
+        ctx.lineTo(p2.x, p2.y);
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      function drawVerticalLine(x0, color, width = 2.6, dashed = []) {
+        const sx = toScreen(x0, 0).x;
+        ctx.save();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = width;
+        ctx.setLineDash(dashed);
+        ctx.beginPath();
+        ctx.moveTo(sx, 0);
+        ctx.lineTo(sx, canvasH);
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      function drawProjection(mx, my, color, showAxisTicks = true) {
+        const p = toScreen(mx, my);
+        const px = toScreen(mx, 0);
+        const py = toScreen(0, my);
+        ctx.save();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 1.4;
+        ctx.setLineDash([4, 4]);
+        ctx.globalAlpha = 0.7;
+        ctx.beginPath();
+        ctx.moveTo(p.x, p.y);
+        ctx.lineTo(px.x, px.y);
+        ctx.moveTo(p.x, p.y);
+        ctx.lineTo(py.x, py.y);
+        ctx.stroke();
+
+        if (showAxisTicks) {
+          ctx.setLineDash([]);
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = color;
+          // small dots on axes
+          ctx.beginPath();
+          ctx.arc(px.x, px.y, 3.2, 0, Math.PI * 2);
+          ctx.arc(py.x, py.y, 3.2, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+
+      function drawPoint(mx, my, opts = {}) {
+        const {
+          fill = '#2563eb',
+          stroke = '#ffffff',
+          radius = 6,
+          draggable = false,
+          label = '',
+          labelOffset = { x: 10, y: -10 },
+          labelBg = null,
+          labelColor = null
+        } = opts;
+        const p = toScreen(mx, my);
+        ctx.save();
+
+        if (draggable) {
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, radius + 5, 0, Math.PI * 2);
+          ctx.fillStyle = fill;
+          ctx.globalAlpha = 0.18;
+          ctx.fill();
+          ctx.globalAlpha = 1;
+        }
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, radius, 0, Math.PI * 2);
+        ctx.fillStyle = fill;
+        ctx.fill();
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = stroke;
+        ctx.stroke();
+
+        if (label) {
+          ctx.font = '600 12px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
+          const tw = ctx.measureText(label).width;
+          let lx = p.x + labelOffset.x;
+          let ly = p.y + labelOffset.y;
+          // Keep inside canvas
+          if (lx + tw + 10 > canvasW) lx = p.x - tw - 16;
+          if (lx < 6) lx = 6;
+          if (ly < 20) ly = p.y + 22;
+          if (ly > canvasH - 8) ly = canvasH - 10;
+
+          if (labelBg) {
+            ctx.fillStyle = labelBg;
+            ctx.strokeStyle = fill;
+            ctx.lineWidth = 1;
+            const padX = 5, padY = 3;
+            const bx = lx - padX, by = ly - 13, bw = tw + padX * 2, bh = 18;
+            ctx.beginPath();
+            if (typeof ctx.roundRect === 'function') {
+              ctx.roundRect(bx, by, bw, bh, 4);
+            } else {
+              ctx.rect(bx, by, bw, bh);
+            }
+            ctx.fill();
+            ctx.stroke();
+          }
+          ctx.fillStyle = labelColor || fill;
+          ctx.fillText(label, lx, ly);
+        }
+        ctx.restore();
+      }
+
+      function drawArrow(x1, y1, x2, y2, color, width = 1.8) {
+        const angle = Math.atan2(y2 - y1, x2 - x1);
+        const head = 8;
+        ctx.save();
+        ctx.strokeStyle = color;
+        ctx.fillStyle = color;
+        ctx.lineWidth = width;
+        ctx.beginPath();
+        ctx.moveTo(x1, y1);
+        ctx.lineTo(x2, y2);
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.moveTo(x2, y2);
+        ctx.lineTo(x2 - head * Math.cos(angle - Math.PI / 6), y2 - head * Math.sin(angle - Math.PI / 6));
+        ctx.lineTo(x2 - head * Math.cos(angle + Math.PI / 6), y2 - head * Math.sin(angle + Math.PI / 6));
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function drawSlopeTriangle(x1, y1, x2, y2, colors, labelDx, labelDy) {
+        const p1 = toScreen(x1, y1);
+        const pc = toScreen(x2, y1);
+        const p2 = toScreen(x2, y2);
+        ctx.save();
+        // Filled subtle triangle
+        ctx.fillStyle = colors.chart2;
+        ctx.globalAlpha = 0.10;
+        ctx.beginPath();
+        ctx.moveTo(p1.x, p1.y);
+        ctx.lineTo(pc.x, pc.y);
+        ctx.lineTo(p2.x, p2.y);
+        ctx.closePath();
+        ctx.fill();
+        ctx.globalAlpha = 1;
+
+        // Legs
+        ctx.strokeStyle = colors.chart2;
+        ctx.lineWidth = 1.8;
+        ctx.setLineDash([4, 3]);
+        ctx.beginPath();
+        ctx.moveTo(p1.x, p1.y);
+        ctx.lineTo(pc.x, pc.y);
+        ctx.lineTo(p2.x, p2.y);
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        // Labels
+        ctx.font = '600 12px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
+        ctx.fillStyle = colors.chart2;
+        ctx.textAlign = 'center';
+        const dxMidX = (p1.x + pc.x) / 2;
+        const dxY = (y2 >= y1) ? pc.y + 16 : pc.y - 8;
+        ctx.fillText(labelDx, dxMidX, dxY);
+
+        ctx.textAlign = x2 >= x1 ? 'left' : 'right';
+        const dyX = x2 >= x1 ? pc.x + 7 : pc.x - 7;
+        const dyMidY = (pc.y + p2.y) / 2 + 4;
+        ctx.fillText(labelDy, dyX, dyMidY);
+        ctx.restore();
+      }
+
+      function drawGridAndAxes(colors, hideNumbers = false) {
+        const scale = state.view.scale;
+        const left = state.view.cx - (canvasW / 2) / scale;
+        const right = state.view.cx + (canvasW / 2) / scale;
+        const bottom = state.view.cy - (canvasH / 2) / scale;
+        const top = state.view.cy + (canvasH / 2) / scale;
+
+        ctx.save();
+        ctx.fillStyle = colors.bg;
+        ctx.fillRect(0, 0, canvasW, canvasH);
+
+        // Quadrant subtle watermarks
+        if (state.showQuadrants) {
+          ctx.font = '600 13px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
+          ctx.fillStyle = colors.muted;
+          ctx.globalAlpha = 0.28;
+          ctx.textAlign = 'center';
+          const origin = toScreen(0, 0);
+          const q1x = Math.min(canvasW - 44, Math.max(origin.x + 56, (origin.x + canvasW) / 2));
+          const q2x = Math.max(44, Math.min(origin.x - 56, origin.x / 2));
+          const qTopY = Math.max(30, Math.min(origin.y - 36, origin.y / 2));
+          const qBotY = Math.min(canvasH - 22, Math.max(origin.y + 44, (origin.y + canvasH) / 2));
+
+          if (origin.x < canvasW - 30 && origin.y > 25) ctx.fillText('第一象限 (Ⅰ)', q1x, qTopY);
+          if (origin.x > 30 && origin.y > 25) ctx.fillText('第二象限 (Ⅱ)', q2x, qTopY);
+          if (origin.x > 30 && origin.y < canvasH - 25) ctx.fillText('第三象限 (Ⅲ)', q2x, qBotY);
+          if (origin.x < canvasW - 30 && origin.y < canvasH - 25) ctx.fillText('第四象限 (Ⅳ)', q1x, qBotY);
+          ctx.globalAlpha = 1;
+        }
+
+        // Gridlines (omit in qualitative sign quiz if hideNumbers is true)
+        if (!hideNumbers) {
+          ctx.strokeStyle = colors.border;
+          ctx.lineWidth = 1;
+          ctx.globalAlpha = 0.55;
+          const xStart = Math.floor(left);
+          const xEnd = Math.ceil(right);
+          const yStart = Math.floor(bottom);
+          const yEnd = Math.ceil(top);
+
+          ctx.beginPath();
+          for (let x = xStart; x <= xEnd; x++) {
+            if (x === 0) continue;
+            const sx = Math.round(toScreen(x, 0).x) + 0.5;
+            ctx.moveTo(sx, 0);
+            ctx.lineTo(sx, canvasH);
+          }
+          for (let y = yStart; y <= yEnd; y++) {
+            if (y === 0) continue;
+            const sy = Math.round(toScreen(0, y).y) + 0.5;
+            ctx.moveTo(0, sy);
+            ctx.lineTo(canvasW, sy);
+          }
+          ctx.stroke();
+          ctx.globalAlpha = 1;
+        }
+
+        // Axes
+        const origin = toScreen(0, 0);
+        const axisXInView = origin.y >= 10 && origin.y <= canvasH - 10;
+        const axisYInView = origin.x >= 10 && origin.x <= canvasW - 10;
+
+        ctx.strokeStyle = colors.fg;
+        ctx.fillStyle = colors.fg;
+        ctx.lineWidth = 1.6;
+
+        // X-axis
+        if (axisXInView) {
+          drawArrow(10, origin.y, canvasW - 10, origin.y, colors.fg, 1.6);
+          ctx.font = 'italic 700 14px Georgia, "Times New Roman", serif';
+          ctx.textAlign = 'right';
+          ctx.fillText('x', canvasW - 14, origin.y - 9);
+        }
+
+        // Y-axis
+        if (axisYInView) {
+          drawArrow(origin.x, canvasH - 10, origin.x, 10, colors.fg, 1.6);
+          ctx.font = 'italic 700 14px Georgia, "Times New Roman", serif';
+          ctx.textAlign = 'left';
+          ctx.fillText('y', origin.x + 10, 20);
+        }
+
+        // Origin label O
+        if (axisXInView && axisYInView) {
+          ctx.font = 'italic 600 13px Georgia, "Times New Roman", serif';
+          ctx.fillStyle = colors.fg;
+          ctx.textAlign = 'right';
+          ctx.fillText('O', origin.x - 6, origin.y + 15);
+        }
+
+        // Tick numbers
+        if (!hideNumbers) {
+          ctx.font = '500 12px ui-monospace, SFMono-Regular, Menlo, monospace';
+          ctx.fillStyle = colors.muted;
+          const step = scale < 26 ? 2 : 1;
+          const xStart = Math.ceil(left / step) * step;
+          const xEnd = Math.floor(right / step) * step;
+          const yStart = Math.ceil(bottom / step) * step;
+          const yEnd = Math.floor(top / step) * step;
+
+          if (axisXInView) {
+            ctx.textAlign = 'center';
+            for (let x = xStart; x <= xEnd; x += step) {
+              if (x === 0) continue;
+              const p = toScreen(x, 0);
+              if (p.x < 20 || p.x > canvasW - 22) continue;
+              ctx.beginPath();
+              ctx.moveTo(p.x, origin.y - 3);
+              ctx.lineTo(p.x, origin.y + 3);
+              ctx.strokeStyle = colors.fg;
+              ctx.lineWidth = 1.2;
+              ctx.stroke();
+              ctx.fillText(String(x), p.x, origin.y + 16);
+            }
+          }
+
+          if (axisYInView) {
+            ctx.textAlign = 'right';
+            for (let y = yStart; y <= yEnd; y += step) {
+              if (y === 0) continue;
+              const p = toScreen(0, y);
+              if (p.y < 22 || p.y > canvasH - 16) continue;
+              ctx.beginPath();
+              ctx.moveTo(origin.x - 3, p.y);
+              ctx.lineTo(origin.x + 3, p.y);
+              ctx.strokeStyle = colors.fg;
+              ctx.lineWidth = 1.2;
+              ctx.stroke();
+              ctx.fillText(String(y), origin.x - 7, p.y + 4);
+            }
+          }
+        }
+        ctx.restore();
+      }
+
+      // ============================================================
+      // Main Render Function
+      // ============================================================
+      function draw() {
+        const colors = getThemeColors();
+        const hideNums = (state.tab === 'quiz' && state.quiz.mode === 'sign');
+        drawGridAndAxes(colors, hideNums);
+
+        if (state.tab === 'concept') {
+          drawConceptScene(colors);
+        } else if (state.tab === 'prop') {
+          drawPropScene(colors);
+        } else if (state.tab === 'linear') {
+          drawLinearScene(colors);
+        } else if (state.tab === 'twopoints') {
+          drawTwoPointsScene(colors);
+        } else if (state.tab === 'quiz') {
+          drawQuizScene(colors);
+        }
+      }
+
+      function drawConceptScene(colors) {
+        const c = state.concept;
+
+        // Optional full line
+        if (c.showLine) {
+          drawLineThrough(c.k, c.b, colors.chart1, 2.6);
+        }
+
+        // Scan trail dots
+        if (c.scanTrail.length > 0) {
+          ctx.save();
+          ctx.fillStyle = colors.chart1;
+          for (const pt of c.scanTrail) {
+            const sp = toScreen(pt.x, pt.y);
+            ctx.beginPath();
+            ctx.arc(sp.x, sp.y, 3.2, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.restore();
+        }
+
+        // Active scanning point
+        if (c.scanning) {
+          const sx = c.scanX;
+          const sy = c.k * sx + c.b;
+          drawProjection(sx, sy, colors.chart1, true);
+          drawPoint(sx, sy, {
+            fill: colors.chart1,
+            stroke: colors.card,
+            radius: 6.5,
+            label: `(${formatNum(sx)}, ${formatNum(sy)})`,
+            labelBg: colors.card,
+            labelColor: colors.fg
+          });
+        }
+
+        // Plotted table points
+        c.plotted.forEach((pt, idx) => {
+          const letter = String.fromCharCode(65 + (idx % 12));
+          drawProjection(pt.x, pt.y, colors.chart1, false);
+          drawPoint(pt.x, pt.y, {
+            fill: colors.chart1,
+            stroke: colors.card,
+            radius: 5.5,
+            label: `${letter}(${formatNum(pt.x)}, ${formatNum(pt.y)})`,
+            labelOffset: { x: 8, y: -8 },
+            labelBg: colors.card,
+            labelColor: colors.fg
+          });
+        });
+
+        // Free test point P
+        const p = c.pointP;
+        const expectedY = c.k * p.x + c.b;
+        const onLine = Math.abs(p.y - expectedY) < 0.05;
+        const pColor = onLine ? colors.success : colors.chart2;
+        drawProjection(p.x, p.y, pColor, true);
+        drawPoint(p.x, p.y, {
+          fill: pColor,
+          stroke: colors.card,
+          radius: 7.5,
+          draggable: true,
+          label: `P(${formatNum(p.x)}, ${formatNum(p.y)}) ${onLine ? '✓ 在线上' : '✗ 不在线上'}`,
+          labelOffset: { x: 10, y: 18 },
+          labelBg: colors.card,
+          labelColor: pColor
+        });
+      }
+
+      function drawPropScene(colors) {
+        const pr = state.prop;
+
+        // Reference line y = x
+        if (pr.showRefYeqX) {
+          drawLineThrough(1, 0, colors.muted, 1.6, [6, 5]);
+          const rp = toScreen(3.5, 3.5);
+          ctx.save();
+          ctx.font = 'italic 600 12px Georgia, serif';
+          ctx.fillStyle = colors.muted;
+          ctx.fillText('参考: y = x', rp.x + 6, rp.y - 6);
+          ctx.restore();
+        }
+
+        // Pinned comparison line
+        if (pr.pinnedK !== null) {
+          drawLineThrough(pr.pinnedK, 0, colors.chart3, 2, [7, 4]);
+          const kF = numToFrac(pr.pinnedK);
+          const tx = pr.pinnedK > 0 ? 2.6 : -2.6;
+          const ty = pr.pinnedK * tx;
+          const sp = toScreen(Math.max(-5, Math.min(5, tx)), Math.max(-4.5, Math.min(4.5, ty)));
+          ctx.save();
+          ctx.font = '600 12px -apple-system, sans-serif';
+          ctx.fillStyle = colors.chart3;
+          ctx.fillText(`对比: ${formatLinearText(kF, makeFrac(0, 1))}`, sp.x + 8, sp.y);
+          ctx.restore();
+        }
+
+        // Guide vertical line at x = 1
+        drawVerticalLine(1, colors.border, 1.2, [3, 4]);
+
+        // Main proportional line
+        drawLineThrough(pr.k, 0, colors.chart1, 2.8);
+
+        // Slope step triangle from (0,0) -> (1,0) -> (1,k)
+        if (pr.showStep) {
+          drawSlopeTriangle(0, 0, 1, pr.k, colors, 'Δx = +1', `Δy = ${pr.k > 0 ? '+' : ''}${formatNum(pr.k)}`);
+        }
+
+        // Origin (0,0)
+        drawPoint(0, 0, {
+          fill: colors.fg,
+          stroke: colors.card,
+          radius: 5,
+          label: '(0, 0)',
+          labelOffset: { x: -46, y: 18 },
+          labelBg: colors.card,
+          labelColor: colors.fg
+        });
+
+        // Draggable handle (1, k)
+        drawProjection(1, pr.k, colors.chart1, true);
+        drawPoint(1, pr.k, {
+          fill: colors.chart1,
+          stroke: colors.card,
+          radius: 8,
+          draggable: true,
+          label: `拖动 (1, ${formatNum(pr.k)})`,
+          labelOffset: { x: 12, y: -10 },
+          labelBg: colors.card,
+          labelColor: colors.chart1
+        });
+      }
+
+      function drawLinearScene(colors) {
+        const ln = state.linear;
+
+        // Enclosed triangle with axes
+        if (ln.showArea && ln.b !== 0 && ln.k !== 0) {
+          const xInt = -ln.b / ln.k;
+          const pO = toScreen(0, 0);
+          const pX = toScreen(xInt, 0);
+          const pY = toScreen(0, ln.b);
+          ctx.save();
+          ctx.fillStyle = colors.chart3;
+          ctx.globalAlpha = 0.16;
+          ctx.beginPath();
+          ctx.moveTo(pO.x, pO.y);
+          ctx.lineTo(pX.x, pX.y);
+          ctx.lineTo(pY.x, pY.y);
+          ctx.closePath();
+          ctx.fill();
+          ctx.globalAlpha = 1;
+          ctx.strokeStyle = colors.chart3;
+          ctx.lineWidth = 1.6;
+          ctx.stroke();
+
+          // Area label at centroid
+          const cx = (pO.x + pX.x + pY.x) / 3;
+          const cy = (pO.y + pX.y + pY.y) / 3;
+          const areaF = makeFrac(Math.abs(numToFrac(ln.b).n * numToFrac(ln.b).n * numToFrac(ln.k).d), 2 * numToFrac(ln.b).d * numToFrac(ln.b).d * Math.abs(numToFrac(ln.k).n));
+          ctx.font = '700 12px -apple-system, sans-serif';
+          ctx.fillStyle = colors.chart3;
+          ctx.textAlign = 'center';
+          ctx.fillText(`S = ${fracText(areaF)}`, cx, cy + 4);
+          ctx.restore();
+        }
+
+        // Ghost proportional line y = kx + shift arrows
+        if (ln.showGhost && ln.b !== 0) {
+          drawLineThrough(ln.k, 0, colors.muted, 1.8, [6, 5]);
+          // Shift arrows at x = 0 and x = 2
+          const shiftXs = [0, 2];
+          for (const sx of shiftXs) {
+            const pFrom = toScreen(sx, ln.k * sx);
+            const pTo = toScreen(sx, ln.k * sx + ln.b);
+            if (Math.abs(pTo.y - pFrom.y) > 12) {
+              drawArrow(pFrom.x, pFrom.y, pTo.x, pTo.y, colors.chart2, 1.8);
+            }
+          }
+          // Shift label
+          const midY = ln.b / 2;
+          const mp = toScreen(0, midY);
+          ctx.save();
+          ctx.font = '600 12px -apple-system, sans-serif';
+          ctx.fillStyle = colors.chart2;
+          ctx.textAlign = 'left';
+          ctx.fillText(`${ln.b > 0 ? '上移' : '下移'} ${formatNum(Math.abs(ln.b))}`, mp.x + 8, mp.y + 4);
+          ctx.restore();
+        }
+
+        // Main line y = kx + b
+        drawLineThrough(ln.k, ln.b, colors.chart1, 2.8);
+
+        // X-intercept (skip when b = 0 since it coincides with y-intercept at origin)
+        if (ln.showIntercepts && ln.k !== 0 && ln.b !== 0) {
+          const xInt = -ln.b / ln.k;
+          const xF = makeFrac(-numToFrac(ln.b).n * numToFrac(ln.k).d, numToFrac(ln.b).d * numToFrac(ln.k).n);
+          drawPoint(xInt, 0, {
+            fill: colors.chart3,
+            stroke: colors.card,
+            radius: 6,
+            label: `(${fracText(xF)}, 0)`,
+            labelOffset: { x: 6, y: 20 },
+            labelBg: colors.card,
+            labelColor: colors.chart3
+          });
+        }
+
+        // Draggable handle 1: y-intercept (0, b)
+        drawPoint(0, ln.b, {
+          fill: colors.chart2,
+          stroke: colors.card,
+          radius: 8,
+          draggable: true,
+          label: `拖 b: (0, ${formatNum(ln.b)})`,
+          labelOffset: { x: 12, y: -10 },
+          labelBg: colors.card,
+          labelColor: colors.chart2
+        });
+
+        // Draggable handle 2: slope handle (1, k + b)
+        drawProjection(1, ln.k + ln.b, colors.chart1, false);
+        drawPoint(1, ln.k + ln.b, {
+          fill: colors.chart1,
+          stroke: colors.card,
+          radius: 7.5,
+          draggable: true,
+          label: `拖 k: (1, ${formatNum(ln.k + ln.b)})`,
+          labelOffset: { x: 10, y: -10 },
+          labelBg: colors.card,
+          labelColor: colors.chart1
+        });
+      }
+
+      function drawTwoPointsScene(colors) {
+        const { A, B } = state.twopoints;
+        const dx = B.x - A.x;
+        const dy = B.y - A.y;
+
+        if (dx === 0 && dy === 0) {
+          // Same point
+        } else if (dx === 0) {
+          drawVerticalLine(A.x, colors.error, 2.6, [6, 4]);
+        } else {
+          const k = dy / dx;
+          const b = A.y - k * A.x;
+          drawLineThrough(k, b, colors.chart1, 2.8);
+          if (dy !== 0) {
+            drawSlopeTriangle(A.x, A.y, B.x, B.y, colors, `Δx = ${dx > 0 ? '+' : ''}${dx}`, `Δy = ${dy > 0 ? '+' : ''}${dy}`);
+          }
+        }
+
+        drawProjection(A.x, A.y, colors.chart2, true);
+        drawProjection(B.x, B.y, colors.chart3, true);
+
+        drawPoint(A.x, A.y, {
+          fill: colors.chart2,
+          stroke: colors.card,
+          radius: 8,
+          draggable: true,
+          label: `A(${A.x}, ${A.y})`,
+          labelOffset: { x: 10, y: -12 },
+          labelBg: colors.card,
+          labelColor: colors.chart2
+        });
+
+        drawPoint(B.x, B.y, {
+          fill: colors.chart3,
+          stroke: colors.card,
+          radius: 8,
+          draggable: true,
+          label: `B(${B.x}, ${B.y})`,
+          labelOffset: { x: 10, y: -12 },
+          labelBg: colors.card,
+          labelColor: colors.chart3
+        });
+      }
+
+      function drawQuizScene(colors) {
+        const qz = state.quiz;
+        const q = qz.question;
+        if (!q) return;
+
+        if (qz.mode === 'plot') {
+          // Hover snap preview when not submitted
+          if (!qz.submitted && state.hoverMath && qz.userPoints.length < 2) {
+            const hx = Math.round(state.hoverMath.x);
+            const hy = Math.round(state.hoverMath.y);
+            drawPoint(hx, hy, {
+              fill: colors.muted,
+              stroke: colors.card,
+              radius: 5,
+              label: `点击选取 (${hx}, ${hy})`,
+              labelOffset: { x: 10, y: -10 },
+              labelBg: colors.card,
+              labelColor: colors.muted
+            });
+          }
+
+          // Student's selected points & connecting line
+          if (qz.userPoints.length === 2) {
+            const [p1, p2] = qz.userPoints;
+            if (p1.x === p2.x) {
+              drawVerticalLine(p1.x, qz.submitted ? (qz.isCorrect ? colors.success : colors.error) : colors.chart2, 2.4);
+            } else {
+              const uk = (p2.y - p1.y) / (p2.x - p1.x);
+              const ub = p1.y - uk * p1.x;
+              const col = qz.submitted ? (qz.isCorrect ? colors.success : colors.error) : colors.chart2;
+              drawLineThrough(uk, ub, col, 2.4);
+            }
+          }
+
+          qz.userPoints.forEach((pt, i) => {
+            drawProjection(pt.x, pt.y, colors.chart2, false);
+            drawPoint(pt.x, pt.y, {
+              fill: colors.chart2,
+              stroke: colors.card,
+              radius: 7,
+              label: `P${i + 1}(${pt.x}, ${pt.y})`,
+              labelBg: colors.card,
+              labelColor: colors.chart2
+            });
+          });
+
+          // Show true answer after submit if wrong
+          if (qz.submitted && !qz.isCorrect) {
+            drawLineThrough(q.k, q.b, colors.success, 2.6, [7, 4]);
+            drawPoint(0, q.b, { fill: colors.success, stroke: colors.card, radius: 5.5, label: `正解 (0, ${q.b})`, labelBg: colors.card, labelColor: colors.success });
+          }
+        } else if (qz.mode === 'read') {
+          // Target line
+          drawLineThrough(q.k, q.b, colors.chart1, 2.8);
+          // Highlight two clean integer grid points on the line so reading is unambiguous
+          q.keyPoints.forEach(pt => {
+            drawPoint(pt.x, pt.y, {
+              fill: colors.chart1,
+              stroke: colors.card,
+              radius: 5.5
+            });
+          });
+
+          // If submitted wrong and student entered valid k, b -> draw comparison line
+          if (qz.submitted && !qz.isCorrect && qz.userLine) {
+            drawLineThrough(qz.userLine.k, qz.userLine.b, colors.error, 2.2, [6, 4]);
+          }
+        } else if (qz.mode === 'point') {
+          // Show line + point after submit (or faint line before submit in 'findCoord' vs hidden in 'onLine')
+          if (qz.submitted) {
+            drawLineThrough(q.k, q.b, colors.chart1, 2.6);
+            drawProjection(q.px, q.py, q.relation === 'on' ? colors.success : colors.chart2, true);
+            drawPoint(q.px, q.py, {
+              fill: q.relation === 'on' ? colors.success : colors.chart2,
+              stroke: colors.card,
+              radius: 7.5,
+              label: `P(${formatNum(q.px)}, ${formatNum(q.py)})`,
+              labelBg: colors.card,
+              labelColor: colors.fg
+            });
+          } else {
+            // Subtle hint preview: show the point or empty plane waiting for verification
+            if (q.subType === 'judge') {
+              drawProjection(q.px, q.py, colors.chart2, true);
+              drawPoint(q.px, q.py, {
+                fill: colors.chart2,
+                stroke: colors.card,
+                radius: 7,
+                label: `P(${formatNum(q.px)}, ${formatNum(q.py)})`,
+                labelBg: colors.card,
+                labelColor: colors.chart2
+              });
+            } else {
+              drawLineThrough(q.k, q.b, colors.chart1, 2.4);
+            }
+          }
+        } else if (qz.mode === 'sign') {
+          // Pure qualitative sketch (numbers hidden by drawGridAndAxes)
+          drawLineThrough(q.k, q.b, colors.chart1, 3.0);
+          if (qz.submitted) {
+            drawPoint(0, q.b, {
+              fill: colors.chart2,
+              stroke: colors.card,
+              radius: 6,
+              label: q.b > 0 ? 'b > 0 (交正半轴)' : (q.b < 0 ? 'b < 0 (交负半轴)' : 'b = 0 (过原点)'),
+              labelBg: colors.card,
+              labelColor: colors.chart2
+            });
+          }
+        }
+      }
+
+      // ============================================================
+      // Interactive Pointer Handling (Mouse + Touch)
+      // ============================================================
+      function getCanvasPos(evt) {
+        const rect = canvas.getBoundingClientRect();
+        return { x: evt.clientX - rect.left, y: evt.clientY - rect.top };
+      }
+
+      function hitTestHandles(sp) {
+        const hitR = 20;
+        if (state.tab === 'concept') {
+          const pp = toScreen(state.concept.pointP.x, state.concept.pointP.y);
+          if (distPx(sp, pp) <= hitR) return { type: 'conceptP' };
+        } else if (state.tab === 'prop') {
+          const mp = toScreen(1, state.prop.k);
+          if (distPx(sp, mp) <= hitR) return { type: 'propK' };
+        } else if (state.tab === 'linear') {
+          const bp = toScreen(0, state.linear.b);
+          const kp = toScreen(1, state.linear.k + state.linear.b);
+          if (distPx(sp, bp) <= hitR) return { type: 'linearB' };
+          if (distPx(sp, kp) <= hitR) return { type: 'linearK' };
+        } else if (state.tab === 'twopoints') {
+          const ap = toScreen(state.twopoints.A.x, state.twopoints.A.y);
+          const bp = toScreen(state.twopoints.B.x, state.twopoints.B.y);
+          if (distPx(sp, ap) <= hitR) return { type: 'abA' };
+          if (distPx(sp, bp) <= hitR) return { type: 'abB' };
+        }
+        return null;
+      }
+
+      canvas.addEventListener('pointerdown', (e) => {
+        const sp = getCanvasPos(e);
+        const mp = toMath(sp.x, sp.y);
+
+        // Quiz plot click
+        if (state.tab === 'quiz' && state.quiz.mode === 'plot' && !state.quiz.submitted) {
+          const gx = Math.round(mp.x);
+          const gy = Math.round(mp.y);
+          // Avoid duplicate point
+          const exists = state.quiz.userPoints.findIndex(p => p.x === gx && p.y === gy);
+          if (exists >= 0) {
+            state.quiz.userPoints.splice(exists, 1);
+          } else {
+            if (state.quiz.userPoints.length >= 2) {
+              state.quiz.userPoints.shift();
+            }
+            state.quiz.userPoints.push({ x: gx, y: gy });
+          }
+          renderQuizInputs();
+          draw();
+          return;
+        }
+
+        const hit = hitTestHandles(sp);
+        if (hit) {
+          state.dragging = hit;
+          canvas.setPointerCapture(e.pointerId);
+          canvas.style.cursor = 'grabbing';
+        } else {
+          state.dragging = { type: 'pan', startSp: sp, startCx: state.view.cx, startCy: state.view.cy };
+          canvas.setPointerCapture(e.pointerId);
+          canvas.style.cursor = 'grabbing';
+        }
+      });
+
+      canvas.addEventListener('pointermove', (e) => {
+        const sp = getCanvasPos(e);
+        const mp = toMath(sp.x, sp.y);
+        state.hoverMath = mp;
+
+        if (!(state.tab === 'quiz' && state.quiz.mode === 'sign')) {
+          coordReadout.textContent = `坐标：(${snapVal(mp.x, 0.5).toFixed(1)}, ${snapVal(mp.y, 0.5).toFixed(1)})`;
+        } else {
+          coordReadout.textContent = '定性示意图（不标刻度）';
+        }
+
+        if (!state.dragging) {
+          const hit = hitTestHandles(sp);
+          if (state.tab === 'quiz' && state.quiz.mode === 'plot' && !state.quiz.submitted) {
+            canvas.style.cursor = 'crosshair';
+            draw();
+          } else {
+            canvas.style.cursor = hit ? 'grab' : 'default';
+          }
+          return;
+        }
+
+        const d = state.dragging;
+        if (d.type === 'pan') {
+          state.view.cx = d.startCx - (sp.x - d.startSp.x) / state.view.scale;
+          state.view.cy = d.startCy + (sp.y - d.startSp.y) / state.view.scale;
+          draw();
+        } else if (d.type === 'conceptP') {
+          state.concept.pointP.x = Math.max(-7, Math.min(7, snapVal(mp.x, 0.5)));
+          state.concept.pointP.y = Math.max(-6, Math.min(6, snapVal(mp.y, 0.5)));
+          updateConceptUI();
+          draw();
+        } else if (d.type === 'propK') {
+          let nk = Math.max(-4, Math.min(4, snapVal(mp.y, 0.5)));
+          if (nk === 0) nk = mp.y >= 0 ? 0.5 : -0.5;
+          state.prop.k = nk;
+          updatePropUI();
+          draw();
+        } else if (d.type === 'linearB') {
+          state.linear.b = Math.max(-5, Math.min(5, snapVal(mp.y, 0.5)));
+          updateLinearUI();
+          draw();
+        } else if (d.type === 'linearK') {
+          let nk = Math.max(-4, Math.min(4, snapVal(mp.y - state.linear.b, 0.5)));
+          if (nk === 0) nk = (mp.y - state.linear.b) >= 0 ? 0.5 : -0.5;
+          state.linear.k = nk;
+          updateLinearUI();
+          draw();
+        } else if (d.type === 'abA') {
+          state.twopoints.A.x = Math.max(-7, Math.min(7, Math.round(mp.x)));
+          state.twopoints.A.y = Math.max(-6, Math.min(6, Math.round(mp.y)));
+          updateTwoPointsUI();
+          draw();
+        } else if (d.type === 'abB') {
+          state.twopoints.B.x = Math.max(-7, Math.min(7, Math.round(mp.x)));
+          state.twopoints.B.y = Math.max(-6, Math.min(6, Math.round(mp.y)));
+          updateTwoPointsUI();
+          draw();
+        }
+      });
+
+      function endDrag(e) {
+        if (state.dragging) {
+          state.dragging = null;
+          canvas.style.cursor = 'default';
+          try { canvas.releasePointerCapture(e.pointerId); } catch (_) {}
+        }
+      }
+      canvas.addEventListener('pointerup', endDrag);
+      canvas.addEventListener('pointercancel', endDrag);
+      canvas.addEventListener('pointerleave', () => {
+        state.hoverMath = null;
+        if (!state.dragging) {
+          coordReadout.textContent = state.tab === 'quiz' && state.quiz.mode === 'sign' ? '定性示意图（不标刻度）' : '鼠标位置：—';
+          if (state.tab === 'quiz' && state.quiz.mode === 'plot') draw();
+        }
+      });
+
+      // Zoom / Reset
+      document.getElementById('btn-zoom-in').addEventListener('click', () => {
+        state._userZoomed = true;
+        state.view.scale = Math.min(72, Math.round(state.view.scale * 1.2));
+        draw();
+      });
+      document.getElementById('btn-zoom-out').addEventListener('click', () => {
+        state._userZoomed = true;
+        state.view.scale = Math.max(18, Math.round(state.view.scale / 1.2));
+        draw();
+      });
+      document.getElementById('btn-reset-view').addEventListener('click', () => {
+        state._userZoomed = false;
+        state.view.cx = 0;
+        state.view.cy = 0;
+        resizeCanvas();
+      });
+
+      // ============================================================
+      // Quadrant Mini-Map Helper
+      // ============================================================
+      function getQuadrants(k, b) {
+        // Returns array of active quadrants 1..4
+        if (k > 0) {
+          if (b > 0) return [1, 2, 3];
+          if (b < 0) return [1, 3, 4];
+          return [1, 3];
+        } else if (k < 0) {
+          if (b > 0) return [1, 2, 4];
+          if (b < 0) return [2, 3, 4];
+          return [2, 4];
+        }
+        return [];
+      }
+
+      function renderQuadBadge(el, activeQuads) {
+        // Visual grid: top-left II, top-right I, bottom-left III, bottom-right IV
+        const order = [
+          { q: 2, label: 'Ⅱ' },
+          { q: 1, label: 'Ⅰ' },
+          { q: 3, label: 'Ⅲ' },
+          { q: 4, label: 'Ⅳ' }
+        ];
+        el.innerHTML = order.map(item =>
+          `<div class="quad-cell ${activeQuads.includes(item.q) ? 'active' : ''}">${item.label}</div>`
+        ).join('');
+      }
+
+      function quadsChinese(qs) {
+        const map = { 1: '一', 2: '二', 3: '三', 4: '四' };
+        const passed = qs.map(q => map[q]).join('、');
+        const missed = [1, 2, 3, 4].filter(q => !qs.includes(q)).map(q => map[q]).join('、');
+        return { passed: `第 ${passed} 象限`, missed: missed ? `不经过第 ${missed} 象限` : '' };
+      }
+
+      // ============================================================
+      // Banner & Blind Mode Synchronization
+      // ============================================================
+      function updateBanner(badgeText, formulaHtml, hintText, legendItems, tipText) {
+        stageBadge.textContent = badgeText;
+        formulaBanner.innerHTML = formulaHtml;
+        canvasHint.textContent = hintText;
+
+        const shouldBlur = state.blindMode && !state.blindPeeked && state.tab !== 'quiz';
+        formulaBanner.classList.toggle('blurred-formula', shouldBlur);
+        btnPeek.classList.toggle('hidden', !shouldBlur);
+
+        footerLegend.innerHTML = legendItems.map(item =>
+          `<span class="inline-flex items-center gap-1.5"><span class="inline-block w-2.5 h-2.5 rounded-full" style="background:${item.color}"></span>${item.text}</span>`
+        ).join('');
+        footerTip.textContent = tipText || '';
+      }
+
+      btnBlind.addEventListener('click', () => {
+        state.blindMode = !state.blindMode;
+        state.blindPeeked = false;
+        btnBlind.dataset.active = String(state.blindMode);
+        btnBlind.textContent = state.blindMode ? '课堂盲测：开' : '课堂盲测：关';
+        refreshCurrentTabUI();
+      });
+
+      btnPeek.addEventListener('click', () => {
+        state.blindPeeked = true;
+        refreshCurrentTabUI();
+      });
+
+      btnQuads.addEventListener('click', () => {
+        state.showQuadrants = !state.showQuadrants;
+        btnQuads.dataset.active = String(state.showQuadrants);
+        draw();
+      });
+
+      // ============================================================
+      // TAB 1: Concept (点与解析式) Logic
+      // ============================================================
+      let scanAnimId = null;
+
+      function stopScan() {
+        state.concept.scanning = false;
+        if (scanAnimId) cancelAnimationFrame(scanAnimId);
+        scanAnimId = null;
+        const btn = document.getElementById('btn-scan-line');
+        btn.textContent = '▶ 连续扫描成线';
+        btn.dataset.active = 'false';
+      }
+
+      function startScan() {
+        const c = state.concept;
+        c.scanning = true;
+        c.scanX = -4.5;
+        c.scanTrail = [];
+        const btn = document.getElementById('btn-scan-line');
+        btn.textContent = '⏸ 停止扫描';
+        btn.dataset.active = 'true';
+
+        let lastTime = performance.now();
+        function step(now) {
+          if (!c.scanning) return;
+          const dt = Math.min(0.05, (now - lastTime) / 1000);
+          lastTime = now;
+          c.scanX += dt * 1.9;
+          const y = c.k * c.scanX + c.b;
+          if (c.scanTrail.length === 0 || Math.abs(c.scanX - c.scanTrail[c.scanTrail.length - 1].x) >= 0.25) {
+            c.scanTrail.push({ x: c.scanX, y });
+          }
+          if (c.scanX > 4.5) {
+            stopScan();
+            draw();
+            return;
+          }
+          draw();
+          scanAnimId = requestAnimationFrame(step);
+        }
+        scanAnimId = requestAnimationFrame(step);
+      }
+
+      function updateConceptUI() {
+        const c = state.concept;
+        const preset = CONCEPT_PRESETS[c.presetIdx];
+        const kF = numToFrac(c.k);
+        const bF = numToFrac(c.b);
+
+        document.querySelectorAll('#concept-presets button').forEach(btn => {
+          btn.dataset.active = String(Number(btn.dataset.preset) === c.presetIdx);
+        });
+        document.getElementById('concept-story').textContent = preset.story;
+
+        // Machine pipeline preview
+        const xVal = parseFloat(document.getElementById('concept-x-input').value);
+        const xNum = Number.isFinite(xVal) ? xVal : 0;
+        const yNum = Math.round((c.k * xNum + c.b) * 100) / 100;
+        document.getElementById('pipe-in').textContent = `x = ${formatNum(xNum)}`;
+        const bStr = c.b === 0 ? '' : (c.b > 0 ? ` + ${formatNum(c.b)}` : ` − ${formatNum(Math.abs(c.b))}`);
+        document.getElementById('pipe-rule').textContent = `${formatNum(c.k)}×(${formatNum(xNum)})${bStr}`;
+        document.getElementById('pipe-out').textContent = `(${formatNum(xNum)}, ${formatNum(yNum)})`;
+
+        // Table
+        const tbody = document.getElementById('concept-table-body');
+        if (c.plotted.length === 0) {
+          tbody.innerHTML = `<tr><td colspan="4" class="py-2 text-[var(--muted-foreground)] font-sans">还没有描点，请点击上方“计算并描点”</td></tr>`;
+        } else {
+          tbody.innerHTML = c.plotted.map((pt, idx) => {
+            const letter = String.fromCharCode(65 + (idx % 12));
+            return `<tr class="border-b border-[var(--card-border)] last:border-0">
+              <td class="py-1 px-2 font-bold">${letter}</td>
+              <td class="py-1 px-2">${formatNum(pt.x)}</td>
+              <td class="py-1 px-2">${formatNum(pt.y)}</td>
+              <td class="py-1 px-2">(${formatNum(pt.x)}, ${formatNum(pt.y)})</td>
+            </tr>`;
+          }).join('');
+        }
+
+        // Point P verification
+        const p = c.pointP;
+        const rhs = Math.round((c.k * p.x + c.b) * 100) / 100;
+        const diff = Math.round((p.y - rhs) * 100) / 100;
+        const onLine = Math.abs(diff) < 0.05;
+        const pBox = document.getElementById('point-p-verify');
+        const rhsExpr = `${formatNum(c.k)} × (${formatNum(p.x)})${bStr} = <strong>${formatNum(rhs)}</strong>`;
+        pBox.innerHTML = `
+          <div>当前点坐标：<span class="font-mono font-bold">P(${formatNum(p.x)}, ${formatNum(p.y)})</span></div>
+          <div>代入解析式左边：<span class="math-var">y</span> = <strong class="font-mono">${formatNum(p.y)}</strong></div>
+          <div>代入解析式右边：<span class="font-mono">${rhsExpr}</span></div>
+          <div class="pt-1 border-t border-[var(--card-border)] font-semibold" style="color:${onLine ? 'var(--success)' : 'var(--warning)'}">
+            ${onLine
+              ? '✓ 左边 = 右边！点 P 的坐标满足解析式，所以点 P 恰好在函数图像上。'
+              : `✗ 左边 ≠ 右边（相差 ${formatNum(Math.abs(diff))}），点 P 在图像${diff > 0 ? '上方' : '下方'}。试试把它拖到直线上！`}
+          </div>
+        `;
+
+        if (state.tab === 'concept') {
+          const colors = getThemeColors();
+          updateBanner(
+            preset.name,
+            formatLinearHTML(kF, bF),
+            '拖动橙/绿色点 P 检验坐标是否满足解析式；也可点击“连续扫描成线”',
+            [
+              { color: colors.chart1, text: '函数图像与描出的点' },
+              { color: colors.success, text: '点在线上（满足解析式）' },
+              { color: colors.chart2, text: '点不在线上（不满足）' }
+            ],
+            '核心口诀：点在图像上 ⇔ 坐标满足解析式'
+          );
+        }
+      }
+
+      // Concept events
+      document.querySelectorAll('#concept-presets button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          stopScan();
+          const idx = Number(btn.dataset.preset);
+          const pr = CONCEPT_PRESETS[idx];
+          state.concept.presetIdx = idx;
+          state.concept.k = pr.k;
+          state.concept.b = pr.b;
+          state.concept.scanTrail = [];
+          state.concept.plotted = [
+            { x: 0, y: pr.b },
+            { x: 2, y: pr.k * 2 + pr.b }
+          ];
+          state.concept.pointP = { x: 1, y: Math.round(pr.k + pr.b + 1) };
+          state.blindPeeked = false;
+          updateConceptUI();
+          draw();
+        });
+      });
+
+      // Quick x buttons
+      const quickXContainer = document.getElementById('quick-x-btns');
+      [-2, -1, 0, 1, 2, 3].forEach(xv => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'pill-btn text-xs font-mono px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:bg-[var(--secondary)] cursor-pointer';
+        b.textContent = String(xv);
+        b.addEventListener('click', () => {
+          document.getElementById('concept-x-input').value = xv;
+          plotCurrentConceptPoint();
+        });
+        quickXContainer.appendChild(b);
+      });
+
+      function plotCurrentConceptPoint() {
+        const c = state.concept;
+        const xVal = parseFloat(document.getElementById('concept-x-input').value);
+        if (!Number.isFinite(xVal)) return;
+        const xClamped = Math.max(-7, Math.min(7, Math.round(xVal * 2) / 2));
+        const yVal = Math.round((c.k * xClamped + c.b) * 100) / 100;
+        if (!c.plotted.some(pt => Math.abs(pt.x - xClamped) < 1e-6)) {
+          c.plotted.push({ x: xClamped, y: yVal });
+          c.plotted.sort((a, b) => a.x - b.x);
+          if (c.plotted.length > 8) c.plotted.shift();
+        }
+        updateConceptUI();
+        draw();
+      }
+
+      document.getElementById('concept-x-input').addEventListener('input', updateConceptUI);
+      document.getElementById('btn-plot-point').addEventListener('click', plotCurrentConceptPoint);
+      document.getElementById('btn-scan-line').addEventListener('click', () => {
+        if (state.concept.scanning) stopScan();
+        else startScan();
+      });
+      document.getElementById('btn-toggle-concept-line').addEventListener('click', (e) => {
+        state.concept.showLine = !state.concept.showLine;
+        e.currentTarget.dataset.active = String(state.concept.showLine);
+        draw();
+      });
+      document.getElementById('btn-clear-plotted').addEventListener('click', () => {
+        stopScan();
+        state.concept.plotted = [];
+        state.concept.scanTrail = [];
+        updateConceptUI();
+        draw();
+      });
+      document.getElementById('btn-snap-p').addEventListener('click', () => {
+        const c = state.concept;
+        const snapY = Math.round((c.k * c.pointP.x + c.b) * 100) / 100;
+        c.pointP.y = snapY;
+        updateConceptUI();
+        draw();
+      });
+
+      // ============================================================
+      // TAB 2: Proportional Function y = kx Logic
+      // ============================================================
+      function updatePropUI() {
+        const pr = state.prop;
+        const kF = numToFrac(pr.k);
+        document.getElementById('prop-k-slider').value = pr.k;
+        document.getElementById('prop-k-badge').textContent = `k = ${fracText(kF)}`;
+
+        document.querySelectorAll('#prop-k-presets button').forEach(btn => {
+          btn.dataset.active = String(Math.abs(Number(btn.dataset.k) - pr.k) < 1e-6);
+        });
+
+        const quads = getQuadrants(pr.k, 0);
+        renderQuadBadge(document.getElementById('prop-quad-badge'), quads);
+        const qInfo = quadsChinese(quads);
+        const absK = Math.abs(pr.k);
+        const steepDesc = absK > 1 ? '比 y = x 更陡（更靠近 y 轴）' : (absK < 1 ? '比 y = x 更平缓（更靠近 x 轴）' : '恰好平分象限角（倾斜 45°）');
+
+        document.getElementById('prop-summary').innerHTML = `
+          <div class="p-2 rounded-lg bg-[var(--background)] border border-[var(--card-border)]">
+            <span class="font-semibold text-[var(--foreground)]">① 必过定点：</span>
+            原点 <span class="font-mono font-bold">(0, 0)</span> 和 <span class="font-mono font-bold">(1, ${fracText(kF)})</span>
+          </div>
+          <div class="p-2 rounded-lg bg-[var(--background)] border border-[var(--card-border)]">
+            <span class="font-semibold text-[var(--foreground)]">② 经过象限：</span>
+            因为 <span class="math-var">k</span> ${pr.k > 0 ? '> 0' : '< 0'}，直线经过 <strong>${qInfo.passed}</strong>
+          </div>
+          <div class="p-2 rounded-lg bg-[var(--background)] border border-[var(--card-border)]">
+            <span class="font-semibold text-[var(--foreground)]">③ 增减性：</span>
+            <span class="math-var">y</span> 随 <span class="math-var">x</span> 的增大而<strong>${pr.k > 0 ? '增大（从左往右上升 ↗）' : '减小（从左往右下降 ↘）'}</strong>；
+            <span class="math-var">x</span> 每增加 1，<span class="math-var">y</span> ${pr.k > 0 ? '增加' : '减少'} <strong>${formatNum(absK)}</strong>
+          </div>
+          <div class="p-2 rounded-lg bg-[var(--background)] border border-[var(--card-border)]">
+            <span class="font-semibold text-[var(--foreground)]">④ 倾斜程度：</span>
+            |<span class="math-var">k</span>| = ${formatNum(absK)}，${steepDesc}（|<span class="math-var">k</span>| 越大越陡）
+          </div>
+        `;
+
+        document.getElementById('prop-table').innerHTML = `
+          <table class="w-full text-center border-collapse">
+            <thead>
+              <tr class="border-b border-[var(--card-border)] text-[var(--muted-foreground)] font-sans">
+                <th class="py-1">取 x</th><th class="py-1">-2</th><th class="py-1">-1</th><th class="py-1 font-bold text-[var(--foreground)]">0</th><th class="py-1 font-bold text-[var(--foreground)]">1</th><th class="py-1">2</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="py-1.5 text-[var(--muted-foreground)] font-sans">得 y</td>
+                <td class="py-1.5">${formatNum(-2 * pr.k)}</td>
+                <td class="py-1.5">${formatNum(-1 * pr.k)}</td>
+                <td class="py-1.5 font-bold">0</td>
+                <td class="py-1.5 font-bold">${formatNum(pr.k)}</td>
+                <td class="py-1.5">${formatNum(2 * pr.k)}</td>
+              </tr>
+            </tbody>
+          </table>
+        `;
+
+        if (state.tab === 'prop') {
+          const colors = getThemeColors();
+          updateBanner(
+            '正比例函数',
+            formatLinearHTML(kF, makeFrac(0, 1)),
+            '直接上下拖动蓝点 (1, k)，观察直线怎样绕原点旋转',
+            [
+              { color: colors.chart1, text: '正比例函数图像' },
+              { color: colors.chart2, text: '台阶三角形（斜率 k 的意义）' }
+            ],
+            '记住：两点确定一条直线，画 y = kx 只需找 (0, 0) 和 (1, k)'
+          );
+        }
+      }
+
+      document.getElementById('prop-k-slider').addEventListener('input', (e) => {
+        let v = parseFloat(e.target.value);
+        if (v === 0) v = state.prop.k > 0 ? -0.5 : 0.5;
+        state.prop.k = v;
+        updatePropUI();
+        draw();
+      });
+
+      document.querySelectorAll('#prop-k-presets button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.prop.k = Number(btn.dataset.k);
+          updatePropUI();
+          draw();
+        });
+      });
+
+      document.getElementById('btn-prop-step').addEventListener('click', (e) => {
+        state.prop.showStep = !state.prop.showStep;
+        e.currentTarget.dataset.active = String(state.prop.showStep);
+        draw();
+      });
+
+      document.getElementById('btn-prop-ref').addEventListener('click', (e) => {
+        state.prop.showRefYeqX = !state.prop.showRefYeqX;
+        e.currentTarget.dataset.active = String(state.prop.showRefYeqX);
+        draw();
+      });
+
+      document.getElementById('btn-prop-pin').addEventListener('click', (e) => {
+        if (state.prop.pinnedK === state.prop.k) {
+          state.prop.pinnedK = null;
+          e.currentTarget.textContent = '固定当前对比线';
+          e.currentTarget.dataset.active = 'false';
+        } else {
+          state.prop.pinnedK = state.prop.k;
+          e.currentTarget.textContent = `清除对比 (k=${formatNum(state.prop.pinnedK)})`;
+          e.currentTarget.dataset.active = 'true';
+        }
+        draw();
+      });
+
+      // ============================================================
+      // TAB 3: Linear Function y = kx + b Logic
+      // ============================================================
+      function updateLinearUI() {
+        const ln = state.linear;
+        const kF = numToFrac(ln.k);
+        const bF = numToFrac(ln.b);
+        const xIntF = makeFrac(-bF.n * kF.d, bF.d * kF.n);
+
+        document.getElementById('linear-k-slider').value = ln.k;
+        document.getElementById('linear-b-slider').value = ln.b;
+        document.getElementById('linear-k-val').textContent = `k = ${fracText(kF)}`;
+        document.getElementById('linear-b-val').textContent = `b = ${fracText(bF)}`;
+
+        const quads = getQuadrants(ln.k, ln.b);
+        renderQuadBadge(document.getElementById('linear-quad-badge'), quads);
+        const qInfo = quadsChinese(quads);
+
+        const shiftText = ln.b === 0
+          ? '此时 b = 0，它就是正比例函数，无需平移。'
+          : `由正比例函数 ${formatLinearHTML(kF, makeFrac(0, 1))} <strong>向${ln.b > 0 ? '上' : '下'}平移 ${formatNum(Math.abs(ln.b))} 个单位</strong>得到（口诀：上加下减）。`;
+
+        const areaF = makeFrac(Math.abs(bF.n * bF.n * kF.d), 2 * bF.d * bF.d * Math.abs(kF.n));
+        const areaText = ln.b === 0
+          ? '直线过原点，不与两坐标轴围成三角形。'
+          : `S = ½ × |${fracText(xIntF)}| × |${fracText(bF)}| = <strong>${fracText(areaF)}</strong>`;
+
+        document.getElementById('linear-summary').innerHTML = `
+          <div class="p-2 rounded-lg bg-[var(--background)] border border-[var(--card-border)]">
+            <span class="font-semibold text-[var(--foreground)]">① 平移联系：</span>${shiftText}
+          </div>
+          <div class="p-2 rounded-lg bg-[var(--background)] border border-[var(--card-border)]">
+            <span class="font-semibold text-[var(--foreground)]">② 坐标轴交点：</span>
+            与 <span class="math-var">y</span> 轴交于 <strong class="font-mono">(0, ${fracText(bF)})</strong>（${ln.b > 0 ? '正半轴' : (ln.b < 0 ? '负半轴' : '原点')}）；
+            与 <span class="math-var">x</span> 轴交于 <strong class="font-mono">(${fracText(xIntF)}, 0)</strong>
+          </div>
+          <div class="p-2 rounded-lg bg-[var(--background)] border border-[var(--card-border)]">
+            <span class="font-semibold text-[var(--foreground)]">③ 象限与增减：</span>
+            经过 <strong>${qInfo.passed}</strong>${qInfo.missed ? `（${qInfo.missed}）` : ''}；
+            <span class="math-var">y</span> 随 <span class="math-var">x</span> 增大而<strong>${ln.k > 0 ? '增大 ↗' : '减小 ↘'}</strong>
+          </div>
+          <div class="p-2 rounded-lg bg-[var(--background)] border border-[var(--card-border)]">
+            <span class="font-semibold text-[var(--foreground)]">④ 与坐标轴围成面积：</span>${areaText}
+          </div>
+        `;
+
+        if (state.tab === 'linear') {
+          const colors = getThemeColors();
+          updateBanner(
+            ln.b === 0 ? '特殊一次函数（正比例）' : '一次函数',
+            formatLinearHTML(kF, bF),
+            '拖橙点 (0, b) 上下平移直线，拖蓝点 (1, k+b) 改变倾斜角度',
+            [
+              { color: colors.chart1, text: '一次函数 y = kx + b' },
+              { color: colors.chart2, text: 'y 轴交点 (0, b) 与平移量' },
+              { color: colors.chart3, text: 'x 轴交点 (-b/k, 0)' }
+            ],
+            '核心口诀：k 定方向（升降），b 定位置（交 y 轴）'
+          );
+        }
+      }
+
+      document.getElementById('linear-k-slider').addEventListener('input', (e) => {
+        let v = parseFloat(e.target.value);
+        if (v === 0) v = state.linear.k > 0 ? -0.5 : 0.5;
+        state.linear.k = v;
+        updateLinearUI();
+        draw();
+      });
+
+      document.getElementById('linear-b-slider').addEventListener('input', (e) => {
+        state.linear.b = parseFloat(e.target.value);
+        updateLinearUI();
+        draw();
+      });
+
+      document.getElementById('btn-linear-ghost').addEventListener('click', (e) => {
+        state.linear.showGhost = !state.linear.showGhost;
+        e.currentTarget.dataset.active = String(state.linear.showGhost);
+        draw();
+      });
+
+      document.getElementById('btn-linear-intercepts').addEventListener('click', (e) => {
+        state.linear.showIntercepts = !state.linear.showIntercepts;
+        e.currentTarget.dataset.active = String(state.linear.showIntercepts);
+        draw();
+      });
+
+      document.getElementById('btn-linear-area').addEventListener('click', (e) => {
+        state.linear.showArea = !state.linear.showArea;
+        e.currentTarget.dataset.active = String(state.linear.showArea);
+        draw();
+      });
+
+      // ============================================================
+      // TAB 4: Two Points -> Equation (待定系数法) Logic
+      // ============================================================
+      function updateTwoPointsUI() {
+        const { A, B } = state.twopoints;
+        document.getElementById('ab-x1').value = A.x;
+        document.getElementById('ab-y1').value = A.y;
+        document.getElementById('ab-x2').value = B.x;
+        document.getElementById('ab-y2').value = B.y;
+
+        const dx = B.x - A.x;
+        const dy = B.y - A.y;
+        const stepsEl = document.getElementById('twopoints-steps');
+        const colors = getThemeColors();
+
+        if (dx === 0 && dy === 0) {
+          stepsEl.innerHTML = `<div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--card-border)]" style="color:var(--warning)">
+            点 A 与点 B 重合在 (${A.x}, ${A.y})！过一点有无数条直线，请拖动其中一个点使它们分开。
+          </div>`;
+          if (state.tab === 'twopoints') {
+            updateBanner('两点重合', '无法唯一确定直线', '拖动 A 或 B 到不同格点', [], '两点才能确定一条直线');
+          }
+          return;
+        }
+
+        if (dx === 0) {
+          stepsEl.innerHTML = `<div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--card-border)] space-y-1.5">
+            <div class="font-semibold" style="color:var(--error)">注意：直线 x = ${A.x} 不是一次函数！</div>
+            <div>因为两点横坐标相同（x₁ = x₂ = ${A.x}），直线垂直于 x 轴。当 x = ${A.x} 时，对应了无数个 y 值，不符合“一个 x 只能对应唯一一个 y”的函数定义。</div>
+          </div>`;
+          if (state.tab === 'twopoints') {
+            updateBanner('竖直直线（非函数）', `<span class="math-var">x</span> = ${A.x}`, '拖动 A 或 B 使横坐标不同', [
+              { color: colors.error, text: '垂直于 x 轴的直线（不是函数）' }
+            ], '函数要求：每个 x 对应唯一 y');
+          }
+          return;
+        }
+
+        const kF = makeFrac(dy, dx);
+        // b = y1 - k * x1 = (y1 * kF.d - kF.n * x1) / kF.d
+        const bF = makeFrac(A.y * kF.d - kF.n * A.x, kF.d);
+
+        const eq1 = A.x === 0 ? `b = ${A.y}` : `${A.x === 1 ? '' : (A.x === -1 ? '−' : A.x)}k + b = ${A.y}`;
+        const eq2 = B.x === 0 ? `b = ${B.y}` : `${B.x === 1 ? '' : (B.x === -1 ? '−' : B.x)}k + b = ${B.y}`;
+
+        const extraNote = kF.n === 0
+          ? `<div class="p-2 rounded-lg bg-[var(--background)] border border-[var(--card-border)]" style="color:var(--warning)">提示：此时 k = 0，y = ${fracHTML(bF)} 是平行于 x 轴的<strong>常函数</strong>，不属于一次函数（一次函数要求 k ≠ 0）。</div>`
+          : (bF.n === 0
+            ? `<div class="p-2 rounded-lg bg-[var(--background)] border border-[var(--card-border)]" style="color:var(--success)">发现：此时 b = 0，直线经过原点，是一条<strong>正比例函数</strong>！</div>`
+            : '');
+
+        stepsEl.innerHTML = `
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--card-border)] space-y-1">
+            <div class="font-semibold text-[var(--foreground)]">第一步：设解析式</div>
+            <div>设所求函数解析式为 <span class="math-expr font-semibold">y = kx + b</span></div>
+          </div>
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--card-border)] space-y-1">
+            <div class="font-semibold text-[var(--foreground)]">第二步：代入两点列方程组</div>
+            <div>将 A(${A.x}, ${A.y})、B(${B.x}, ${B.y}) 代入解析式，得：</div>
+            <div class="font-mono pl-2 border-l-2 border-[var(--primary)]">
+              <div>① ${eq1}</div>
+              <div>② ${eq2}</div>
+            </div>
+          </div>
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--card-border)] space-y-1">
+            <div class="font-semibold text-[var(--foreground)]">第三步：消去 b，求出 k 和 b</div>
+            <div>② − ① 得：<span class="math-var">k</span> = <span class="frac"><span class="num">${B.y} − (${A.y})</span><span class="den">${B.x} − (${A.x})</span></span> = <span class="frac"><span class="num">${dy}</span><span class="den">${dx}</span></span> = <strong>${fracHTML(kF)}</strong></div>
+            <div>代回 ① 得：<span class="math-var">b</span> = ${A.y} − (${fracHTML(kF)}) × (${A.x}) = <strong>${fracHTML(bF)}</strong></div>
+          </div>
+          <div class="p-2.5 rounded-lg bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">
+            <span class="font-semibold">第四步：写出结论 → </span>
+            <span class="math-expr text-sm font-bold">${formatLinearHTML(kF, bF)}</span>
+          </div>
+          ${extraNote}
+        `;
+
+        if (state.tab === 'twopoints') {
+          updateBanner(
+            kF.n === 0 ? '常函数' : (bF.n === 0 ? '正比例函数' : '一次函数'),
+            formatLinearHTML(kF, bF),
+            '在坐标系上拖动点 A、B，观察斜率三角形与待定系数法如何同步变化',
+            [
+              { color: colors.chart2, text: `点 A(${A.x}, ${A.y})` },
+              { color: colors.chart3, text: `点 B(${B.x}, ${B.y})` },
+              { color: colors.chart1, text: '唯一确定的直线' }
+            ],
+            '几何意义：k = Δy / Δx（纵坐标之差 ÷ 横坐标之差）'
+          );
+        }
+      }
+
+      ['ab-x1', 'ab-y1', 'ab-x2', 'ab-y2'].forEach(id => {
+        document.getElementById(id).addEventListener('input', () => {
+          const v = (elId, fallback) => {
+            const n = parseInt(document.getElementById(elId).value, 10);
+            return Number.isFinite(n) ? Math.max(-7, Math.min(7, n)) : fallback;
+          };
+          state.twopoints.A.x = v('ab-x1', state.twopoints.A.x);
+          state.twopoints.A.y = v('ab-y1', state.twopoints.A.y);
+          state.twopoints.B.x = v('ab-x2', state.twopoints.B.x);
+          state.twopoints.B.y = v('ab-y2', state.twopoints.B.y);
+          updateTwoPointsUI();
+          draw();
+        });
+      });
+
+      document.getElementById('btn-random-ab').addEventListener('click', () => {
+        const randInt = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min;
+        let x1 = randInt(-4, 1);
+        let x2 = randInt(x1 + 1, 4);
+        let y1 = randInt(-4, 4);
+        let y2 = randInt(-4, 4);
+        state.twopoints.A = { x: x1, y: y1 };
+        state.twopoints.B = { x: x2, y: y2 };
+        state.blindPeeked = false;
+        updateTwoPointsUI();
+        draw();
+      });
+
+      // ============================================================
+      // TAB 5: Interactive Quiz Engine (互动闯关)
+      // ============================================================
+      function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+
+      function generateQuestion(mode) {
+        const qz = state.quiz;
+        qz.mode = mode;
+        qz.submitted = false;
+        qz.isCorrect = false;
+        qz.userPoints = [];
+        qz.userLine = null;
+        qz.selectedSignK = null;
+        qz.selectedSignB = null;
+        qz.selectedPointChoice = null;
+
+        // Clean k values & b values suited for middle school
+        const cleanKs = [-2, -1, -0.5, 0.5, 1, 2, 3, -3];
+        const cleanBs = [-3, -2, -1, 0, 1, 2, 3];
+
+        if (mode === 'plot') {
+          const k = pick([-2, -1, -0.5, 0.5, 1, 2]);
+          const b = pick([-3, -2, -1, 0, 1, 2, 3]);
+          qz.question = { k, b, kF: numToFrac(k), bF: numToFrac(b) };
+        } else if (mode === 'read') {
+          const k = pick([-2, -1, -0.5, 0.5, 1, 2]);
+          const b = pick([-3, -2, -1, 0, 1, 2, 3]);
+          // Find 2 nice integer points within [-4, 4]
+          const stepX = Number.isInteger(k) ? 1 : 2;
+          const pts = [];
+          for (let x = -4; x <= 4; x += stepX) {
+            const y = k * x + b;
+            if (Number.isInteger(y) && y >= -4 && y <= 4) {
+              pts.push({ x, y });
+            }
+          }
+          const keyPoints = pts.length >= 2 ? [pts[0], pts[pts.length - 1]] : [{ x: 0, y: b }, { x: stepX, y: k * stepX + b }];
+          qz.question = { k, b, kF: numToFrac(k), bF: numToFrac(b), keyPoints };
+        } else if (mode === 'point') {
+          const k = pick([-2, -1, 1, 2, 3]);
+          const b = pick([-3, -2, -1, 0, 1, 2, 3]);
+          const subType = Math.random() < 0.5 ? 'judge' : 'findCoord';
+          const px = pick([-3, -2, -1, 1, 2, 3]);
+          const trueY = k * px + b;
+          if (subType === 'judge') {
+            const rel = pick(['on', 'on', 'above', 'below']);
+            const delta = rel === 'on' ? 0 : (rel === 'above' ? pick([1, 2]) : pick([-1, -2]));
+            const py = trueY + delta;
+            qz.question = { subType, k, b, kF: numToFrac(k), bF: numToFrac(b), px, py, trueY, relation: rel };
+          } else {
+            const askFor = pick(['x', 'y']);
+            qz.question = { subType, askFor, k, b, kF: numToFrac(k), bF: numToFrac(b), px, py: trueY, relation: 'on' };
+          }
+        } else if (mode === 'sign') {
+          const k = pick([-2, -1, -0.7, 0.7, 1, 2]);
+          const b = pick([-2.5, -1.5, 0, 1.5, 2.5]);
+          qz.question = {
+            k, b,
+            signK: k > 0 ? 'pos' : 'neg',
+            signB: b > 0 ? 'pos' : (b < 0 ? 'neg' : 'zero')
+          };
+        }
+
+        // Reset viewport to centered so question is always cleanly visible
+        state.view.cx = 0;
+        state.view.cy = 0;
+        renderQuizUI();
+        draw();
+      }
+
+      function renderQuizUI() {
+        const qz = state.quiz;
+        const q = qz.question;
+        if (!q) return;
+
+        document.querySelectorAll('#quiz-mode-btns button').forEach(btn => {
+          btn.dataset.active = String(btn.dataset.qmode === qz.mode);
+        });
+        document.getElementById('quiz-correct').textContent = qz.correct;
+        document.getElementById('quiz-total').textContent = qz.total;
+        document.getElementById('quiz-streak').textContent = qz.streak;
+
+        const hintBox = document.getElementById('quiz-hint-box');
+        hintBox.classList.add('hidden');
+        const fb = document.getElementById('quiz-feedback');
+        fb.classList.add('hidden');
+
+        const tagEl = document.getElementById('quiz-tag');
+        const promptEl = document.getElementById('quiz-prompt');
+        const colors = getThemeColors();
+
+        if (qz.mode === 'plot') {
+          tagEl.textContent = '关卡 ① · 描点作图';
+          promptEl.innerHTML = `请在左侧坐标系中，<strong>点击 2 个不同的格点</strong>，画出函数 <span class="math-expr font-bold text-base">${formatLinearHTML(q.kF, q.bF)}</span> 的图像。`;
+          hintBox.innerHTML = `提示：令 <span class="math-var">x</span> = 0，直接得到与 y 轴交点 (0, ${q.b})；再取一个好算的整数 <span class="math-var">x</span>（如 x = ${Number.isInteger(q.k) ? 1 : 2}）代入求出 <span class="math-var">y</span>！`;
+          updateBanner('闯关 · 描点作图', formatLinearHTML(q.kF, q.bF), '在左侧坐标系直接点击两个格点连成直线', [
+            { color: colors.chart2, text: '你选取的点和直线' },
+            { color: colors.success, text: '标准答案' }
+          ], '两步法：先代入算两点，再在坐标系描点');
+        } else if (qz.mode === 'read') {
+          tagEl.textContent = '关卡 ② · 看图写解析式';
+          promptEl.innerHTML = `观察左侧坐标系中的蓝色直线（已标出两个格点），写出它的一次函数解析式 <span class="math-expr font-semibold">y = kx + b</span> 中的 <span class="math-var">k</span> 和 <span class="math-var">b</span>（支持小数或分数如 1/2）：`;
+          hintBox.innerHTML = `提示：先看直线与 y 轴交点，纵坐标就是 <span class="math-var">b</span>；再找两个格点，用 <span class="math-var">k</span> = Δy ÷ Δx 算出斜率！`;
+          updateBanner('闯关 · 看图写式', 'y = ? x + ?', '观察直线经过的格点，在右侧填入 k 和 b', [
+            { color: colors.chart1, text: '题目给出的直线' }
+          ], '技巧：先读 y 轴截距 b，再看台阶算 k');
+        } else if (qz.mode === 'point') {
+          tagEl.textContent = '关卡 ③ · 点与解析式';
+          if (q.subType === 'judge') {
+            promptEl.innerHTML = `已知函数 <span class="math-expr font-bold">${formatLinearHTML(q.kF, q.bF)}</span>，点 <strong class="font-mono">P(${q.px}, ${q.py})</strong> 与该函数图像的位置关系是？`;
+            hintBox.innerHTML = `提示：把 x = ${q.px} 代入解析式算出对应的 y 值，再和点 P 的纵坐标 ${q.py} 比较大小！`;
+          } else if (q.askFor === 'y') {
+            promptEl.innerHTML = `已知点 <strong class="font-mono">P(${q.px}, m)</strong> 在函数 <span class="math-expr font-bold">${formatLinearHTML(q.kF, q.bF)}</span> 的图像上，求 <span class="math-var">m</span> 的值：`;
+            hintBox.innerHTML = `提示：点在图像上说明坐标满足解析式，直接把 x = ${q.px} 代入右边算出 y 即可。`;
+          } else {
+            promptEl.innerHTML = `已知点 <strong class="font-mono">P(a, ${q.py})</strong> 在函数 <span class="math-expr font-bold">${formatLinearHTML(q.kF, q.bF)}</span> 的图像上，求 <span class="math-var">a</span> 的值：`;
+            hintBox.innerHTML = `提示：把 y = ${q.py} 代入解析式，解关于 a 的一元一次方程 ${q.k}a ${q.b >= 0 ? '+ ' + q.b : '− ' + Math.abs(q.b)} = ${q.py}。`;
+          }
+          updateBanner('闯关 · 点线关系', formatLinearHTML(q.kF, q.bF), '先代数计算，提交后在坐标系上直观验证', [
+            { color: colors.chart1, text: '函数图像' },
+            { color: colors.chart2, text: '待检验点 P' }
+          ], '点在图像上 ⇔ 坐标满足解析式');
+        } else if (qz.mode === 'sign') {
+          tagEl.textContent = '关卡 ④ · k, b 符号与象限';
+          promptEl.innerHTML = `观察左侧一次函数 <span class="math-expr font-semibold">y = kx + b</span> 的草图，判断 <span class="math-var">k</span> 和 <span class="math-var">b</span> 的符号：`;
+          hintBox.innerHTML = `提示：从左往右看，上升则 k > 0，下降则 k < 0；看直线与 y 轴交点，在正半轴则 b > 0，原点则 b = 0，负半轴则 b < 0。`;
+          updateBanner('闯关 · 符号判断', '判断 k、b 的正负号', '根据直线走向与 y 轴交点位置作答', [
+            { color: colors.chart1, text: '一次函数示意图' }
+          ], '中考必考基础题：左低右高 k>0，交正半轴 b>0');
+        }
+
+        renderQuizInputs();
+      }
+
+      function renderQuizInputs() {
+        const qz = state.quiz;
+        const q = qz.question;
+        const container = document.getElementById('quiz-inputs');
+        if (!q) return;
+
+        if (qz.mode === 'plot') {
+          const pText = qz.userPoints.length === 0
+            ? '还未选点（请在左侧坐标系点击 2 个格点）'
+            : qz.userPoints.map((p, i) => `P${i + 1}(${p.x}, ${p.y})`).join(' ， ');
+          container.innerHTML = `
+            <div class="text-xs bg-[var(--background)] border border-[var(--card-border)] rounded-lg p-2.5 flex items-center justify-between gap-2">
+              <span class="font-mono">${pText}</span>
+              <button id="btn-clear-quiz-pts" type="button" class="text-xs px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] cursor-pointer">重选</button>
+            </div>
+          `;
+          document.getElementById('btn-clear-quiz-pts').addEventListener('click', () => {
+            if (qz.submitted) return;
+            qz.userPoints = [];
+            renderQuizInputs();
+            draw();
+          });
+        } else if (qz.mode === 'read') {
+          container.innerHTML = `
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <label class="flex items-center gap-2 bg-[var(--background)] border border-[var(--card-border)] rounded-lg px-2.5 py-2">
+                <span class="math-var font-bold text-sm">k =</span>
+                <input id="quiz-in-k" type="text" placeholder="如 2 或 -1/2" class="w-full bg-transparent outline-none font-mono text-[var(--foreground)]" />
+              </label>
+              <label class="flex items-center gap-2 bg-[var(--background)] border border-[var(--card-border)] rounded-lg px-2.5 py-2">
+                <span class="math-var font-bold text-sm">b =</span>
+                <input id="quiz-in-b" type="text" placeholder="如 0 或 -3" class="w-full bg-transparent outline-none font-mono text-[var(--foreground)]" />
+              </label>
+            </div>
+          `;
+          container.querySelectorAll('input').forEach(inp => {
+            inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') submitQuiz(); });
+          });
+        } else if (qz.mode === 'point') {
+          if (q.subType === 'judge') {
+            const opts = [
+              { id: 'on', label: '点 P 恰好在函数图像上' },
+              { id: 'above', label: '不在图像上（在图像上方）' },
+              { id: 'below', label: '不在图像上（在图像下方）' }
+            ];
+            container.innerHTML = `<div class="space-y-1.5">${opts.map(o => `
+              <button type="button" data-pchoice="${o.id}" data-active="${qz.selectedPointChoice === o.id}"
+                class="pill-btn w-full text-left text-xs px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+                ${o.label}
+              </button>
+            `).join('')}</div>`;
+            container.querySelectorAll('button').forEach(btn => {
+              btn.addEventListener('click', () => {
+                if (qz.submitted) return;
+                qz.selectedPointChoice = btn.dataset.pchoice;
+                renderQuizInputs();
+              });
+            });
+          } else {
+            const varName = q.askFor === 'y' ? 'm' : 'a';
+            container.innerHTML = `
+              <label class="flex items-center gap-2 text-xs bg-[var(--background)] border border-[var(--card-border)] rounded-lg px-3 py-2">
+                <span class="math-var font-bold text-sm">${varName} =</span>
+                <input id="quiz-in-val" type="text" placeholder="输入数值" class="w-full bg-transparent outline-none font-mono text-[var(--foreground)]" />
+              </label>
+            `;
+            document.getElementById('quiz-in-val').addEventListener('keydown', (e) => {
+              if (e.key === 'Enter') submitQuiz();
+            });
+          }
+        } else if (qz.mode === 'sign') {
+          container.innerHTML = `
+            <div class="space-y-2 text-xs">
+              <div class="flex items-center gap-2">
+                <span class="font-semibold w-12"><span class="math-var">k</span> 的符号</span>
+                <button type="button" data-sk="pos" data-active="${qz.selectedSignK === 'pos'}" class="pill-btn flex-1 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] font-mono cursor-pointer">k &gt; 0</button>
+                <button type="button" data-sk="neg" data-active="${qz.selectedSignK === 'neg'}" class="pill-btn flex-1 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] font-mono cursor-pointer">k &lt; 0</button>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="font-semibold w-12"><span class="math-var">b</span> 的符号</span>
+                <button type="button" data-sb="pos" data-active="${qz.selectedSignB === 'pos'}" class="pill-btn flex-1 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] font-mono cursor-pointer">b &gt; 0</button>
+                <button type="button" data-sb="zero" data-active="${qz.selectedSignB === 'zero'}" class="pill-btn flex-1 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] font-mono cursor-pointer">b = 0</button>
+                <button type="button" data-sb="neg" data-active="${qz.selectedSignB === 'neg'}" class="pill-btn flex-1 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] font-mono cursor-pointer">b &lt; 0</button>
+              </div>
+            </div>
+          `;
+          container.querySelectorAll('[data-sk]').forEach(b => b.addEventListener('click', () => {
+            if (qz.submitted) return;
+            qz.selectedSignK = b.dataset.sk;
+            renderQuizInputs();
+          }));
+          container.querySelectorAll('[data-sb]').forEach(b => b.addEventListener('click', () => {
+            if (qz.submitted) return;
+            qz.selectedSignB = b.dataset.sb;
+            renderQuizInputs();
+          }));
+        }
+      }
+
+      function submitQuiz() {
+        const qz = state.quiz;
+        const q = qz.question;
+        if (!q || qz.submitted) return;
+
+        const fb = document.getElementById('quiz-feedback');
+        let ok = false;
+        let msg = '';
+
+        if (qz.mode === 'plot') {
+          if (qz.userPoints.length < 2) {
+            showQuizFeedback(false, '请先在左侧坐标系上点击选择 2 个不同的格点！', false);
+            return;
+          }
+          const [p1, p2] = qz.userPoints;
+          const ok1 = Math.abs(p1.y - (q.k * p1.x + q.b)) < 1e-6;
+          const ok2 = Math.abs(p2.y - (q.k * p2.x + q.b)) < 1e-6;
+          ok = ok1 && ok2;
+          if (ok) {
+            msg = `太棒了！点 P₁(${p1.x}, ${p1.y}) 和 P₂(${p2.x}, ${p2.y}) 都满足 ${formatLinearHTML(q.kF, q.bF)}，连成的直线完全正确！`;
+          } else {
+            const e1 = `P₁(${p1.x}, ${p1.y})：代入得 y = ${formatNum(q.k * p1.x + q.b)}（${ok1 ? '✓' : '✗'}）`;
+            const e2 = `P₂(${p2.x}, ${p2.y})：代入得 y = ${formatNum(q.k * p2.x + q.b)}（${ok2 ? '✓' : '✗'}）`;
+            msg = `画偏啦！${e1}；${e2}。绿色虚线已为你标出正确直线，注意对比！`;
+          }
+        } else if (qz.mode === 'read') {
+          const uk = parseUserNumber(document.getElementById('quiz-in-k').value);
+          const ub = parseUserNumber(document.getElementById('quiz-in-b').value);
+          if (uk === null || ub === null) {
+            showQuizFeedback(false, '请完整输入 k 和 b 的数值（例如 2、-1/2、0）。', false);
+            return;
+          }
+          qz.userLine = { k: uk, b: ub };
+          ok = Math.abs(uk - q.k) < 1e-4 && Math.abs(ub - q.b) < 1e-4;
+          if (ok) {
+            msg = `完全正确！该直线的解析式正是 ${formatLinearHTML(q.kF, q.bF)}。`;
+          } else {
+            const [pt1, pt2] = q.keyPoints;
+            msg = `再仔细看看！正确答案是 <strong>${formatLinearHTML(q.kF, q.bF)}</strong>（图中红色虚线是你输入的直线）。直线与 y 轴交于 (0, ${q.b}) 得 b = ${q.b}，经过 (${pt1.x}, ${pt1.y}) 和 (${pt2.x}, ${pt2.y}) 得 k = (${pt2.y} − ${pt1.y}) ÷ (${pt2.x} − ${pt1.x}) = ${fracText(q.kF)}。`;
+          }
+        } else if (qz.mode === 'point') {
+          if (q.subType === 'judge') {
+            if (!qz.selectedPointChoice) {
+              showQuizFeedback(false, '请先选择一个选项！', false);
+              return;
+            }
+            ok = qz.selectedPointChoice === q.relation;
+            const relText = q.relation === 'on' ? '恰好在图像上' : (q.relation === 'above' ? '在图像上方' : '在图像下方');
+            msg = `${ok ? '判断准确！' : '差一点！'}把 x = ${q.px} 代入解析式得 y = ${q.trueY}，而点 P 的纵坐标是 ${q.py}，所以点 P <strong>${relText}</strong>（已在左侧画图验证）。`;
+          } else {
+            const uVal = parseUserNumber(document.getElementById('quiz-in-val').value);
+            if (uVal === null) {
+              showQuizFeedback(false, '请先输入计算结果！', false);
+              return;
+            }
+            const target = q.askFor === 'y' ? q.py : q.px;
+            ok = Math.abs(uVal - target) < 1e-4;
+            msg = `${ok ? '计算正确！' : `正确答案是 ${target}。`}将点 (${q.px}, ${q.py}) 代入 ${formatLinearHTML(q.kF, q.bF)} 左右两边相等，已在左侧坐标系标出点 P！`;
+          }
+        } else if (qz.mode === 'sign') {
+          if (!qz.selectedSignK || !qz.selectedSignB) {
+            showQuizFeedback(false, '请同时选择 k 和 b 的符号！', false);
+            return;
+          }
+          ok = qz.selectedSignK === q.signK && qz.selectedSignB === q.signB;
+          const kDesc = q.signK === 'pos' ? 'k > 0（从左往右上升）' : 'k < 0（从左往右下降）';
+          const bDesc = q.signB === 'pos' ? 'b > 0（交 y 轴正半轴）' : (q.signB === 'neg' ? 'b < 0（交 y 轴负半轴）' : 'b = 0（过原点）');
+          msg = `${ok ? '完全正确！' : '再观察图像特征：'}这条直线满足 <strong>${kDesc}</strong> 且 <strong>${bDesc}</strong>。`;
+        }
+
+        qz.submitted = true;
+        qz.isCorrect = ok;
+        qz.total += 1;
+        if (ok) { qz.correct += 1; qz.streak += 1; }
+        else { qz.streak = 0; }
+
+        document.getElementById('quiz-correct').textContent = qz.correct;
+        document.getElementById('quiz-total').textContent = qz.total;
+        document.getElementById('quiz-streak').textContent = qz.streak;
+        showQuizFeedback(ok, msg, true);
+        draw();
+      }
+
+      function showQuizFeedback(ok, html, isFinal) {
+        const fb = document.getElementById('quiz-feedback');
+        fb.classList.remove('hidden');
+        fb.style.borderColor = ok ? 'var(--success)' : (isFinal ? 'var(--error)' : 'var(--warning)');
+        fb.style.background = 'var(--background)';
+        fb.innerHTML = `<div style="color:${ok ? 'var(--success)' : (isFinal ? 'var(--error)' : 'var(--warning)')}" class="font-semibold mb-0.5">${ok ? '✓ 回答正确' : (isFinal ? '✗ 还没完全对' : '提示')}</div><div>${html}</div>`;
+      }
+
+      document.querySelectorAll('#quiz-mode-btns button').forEach(btn => {
+        btn.addEventListener('click', () => generateQuestion(btn.dataset.qmode));
+      });
+      document.getElementById('btn-quiz-submit').addEventListener('click', submitQuiz);
+      document.getElementById('btn-quiz-next').addEventListener('click', () => generateQuestion(state.quiz.mode));
+      document.getElementById('btn-quiz-hint').addEventListener('click', () => {
+        document.getElementById('quiz-hint-box').classList.toggle('hidden');
+      });
+
+      // ============================================================
+      // Tab Switching & Lifecycle
+      // ============================================================
+      const tabPanels = {
+        concept: document.getElementById('panel-concept'),
+        prop: document.getElementById('panel-prop'),
+        linear: document.getElementById('panel-linear'),
+        twopoints: document.getElementById('panel-twopoints'),
+        quiz: document.getElementById('panel-quiz')
+      };
+
+      function switchTab(tabName) {
+        stopScan();
+        state.tab = tabName;
+        state.blindPeeked = false;
+
+        document.querySelectorAll('nav [role="tab"]').forEach(btn => {
+          btn.dataset.active = String(btn.dataset.tab === tabName);
+        });
+        Object.entries(tabPanels).forEach(([key, el]) => {
+          el.classList.toggle('hidden', key !== tabName);
+        });
+
+        if (tabName === 'quiz' && !state.quiz.question) {
+          generateQuestion(state.quiz.mode);
+        } else {
+          refreshCurrentTabUI();
+          draw();
+        }
+      }
+
+      function refreshCurrentTabUI() {
+        if (state.tab === 'concept') updateConceptUI();
+        else if (state.tab === 'prop') updatePropUI();
+        else if (state.tab === 'linear') updateLinearUI();
+        else if (state.tab === 'twopoints') updateTwoPointsUI();
+        else if (state.tab === 'quiz') renderQuizUI();
+      }
+
+      document.querySelectorAll('nav [role="tab"]').forEach(btn => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+
+      // Theme change & resize listeners
+      window.addEventListener('themechange', () => {
+        refreshCurrentTabUI();
+        draw();
+      });
+      window.addEventListener('resize', resizeCanvas);
+
+      
+      const btnThemeToggle = document.getElementById('btn-theme-toggle');
+      if (btnThemeToggle) {
+        btnThemeToggle.addEventListener('click', () => {
+          const isDark = document.documentElement.classList.toggle('dark');
+          btnThemeToggle.textContent = isDark ? '明亮方格本' : '护眼黑板';
+          window.dispatchEvent(new Event('themechange'));
+        });
+      }
+      if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+        window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(() => {}); });
+      }
+      let deferredInstallPrompt = null;
+      const btnInstallPwa = document.getElementById('btn-install-pwa');
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault(); deferredInstallPrompt = e;
+        if (btnInstallPwa) btnInstallPwa.classList.remove('hidden');
+      });
+      if (btnInstallPwa) {
+        btnInstallPwa.addEventListener('click', async () => {
+          if (!deferredInstallPrompt) return;
+          deferredInstallPrompt.prompt();
+          await deferredInstallPrompt.userChoice;
+          deferredInstallPrompt = null;
+          btnInstallPwa.classList.add('hidden');
+        });
+      }
+      // Initialize
+      updateConceptUI();
+      updatePropUI();
+      updateLinearUI();
+      updateTwoPointsUI();
+      resizeCanvas();
+    })();
+  </script>
+</body>
+</html>
